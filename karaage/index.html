@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="karaage.css?v=20261221b">
+<link rel="stylesheet" href="karaage.css?v=20261221c">
 </head>
 <body>
 
@@ -30,6 +30,7 @@
     <li><a href="#sample">試し読み</a></li>
     <li><a href="#map">会場</a></li>
     <li><a href="#event">頒布</a></li>
+    <li><a href="#visit">来場の方へ</a></li>
     <li><a href="#movie">告知動画</a></li>
     <li><a href="#backlist">既刊</a></li>
     <li><a href="../">プロフィール</a></li>
@@ -326,16 +327,74 @@
     </div>
     <!-- 8. リンクが決まったら span を a に替える -->
     <div class="links rv">
-      <span class="lk soon"><b>コミケWebカタログ</b><i>サークル情報・配置図</i><em>準備中</em></span>
+      <a class="lk" href="https://webcatalog-auth.circle.ms/Perma/Circle/10455812/" target="_blank" rel="noopener"><b>コミケWebカタログ</b><i>毎食唐揚のサークル情報・配置</i><em>開く</em></a>
       <span class="lk soon"><b>BOOTH（通販）</b><i>会場に来られない方へ</i><em>準備中</em></span>
     </div>
+  </div>
+</section>
+
+<!-- 来場される方へ（リストバンド・天気・服装・地図の印刷・参考リンク）。公式の情報はリンク先が正 -->
+<section class="feature alt" id="visit">
+  <div class="wrap">
+    <p class="fno rv">08 — VISIT</p>
+    <p class="fword rv" aria-hidden="true">Visit</p>
+    <h3 class="rv">会場に来られる方へ</h3>
+    <div class="vs">
+      <article class="v rv">
+        <p class="v-k">入場</p>
+        <h4>入場にはリストバンドかチケットが必要です</h4>
+        <p>コミックマーケット109は、チケットまたはリストバンド型参加証がないと入場できません。会場での引き換えはありません。詳しくはコミケ公式サイトで確かめてください。</p>
+        <p class="v-hl">毎食唐揚の新刊は、午後に来ていただいても買えるよう用意しています。</p>
+        <p>3日目（12/31）の午後入場は12:30頃からです。午後入場のリストバンド型参加証は、アニメイト・とらのあな・メロンブックスの店舗と通販で販売されています。公式も、できるだけ専門店での事前購入を勧めています。</p>
+        <div class="v-btns">
+          <a class="pill gold" href="https://www.animate-onlineshop.jp/pn/%E3%80%90%E3%83%91%E3%83%B3%E3%83%95%E3%80%91%E3%82%B3%E3%83%9F%E3%83%83%E3%82%AF%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88109+%E3%83%AA%E3%82%B9%E3%83%88%E3%83%90%E3%83%B3%E3%83%89%E5%9E%8B%E5%8F%82%E5%8A%A0%E8%A8%BC%E3%80%903%E6%97%A5%E7%9B%AE%E5%8D%88%E5%BE%8C%E3%80%91/pd/3654339/" target="_blank" rel="noopener">アニメイト通販：3日目午後のリストバンド</a>
+          <a class="pill" href="https://www.comiket.co.jp/info-a/C109/C109EntryTicket4.html" target="_blank" rel="noopener">公式：リストバンド型参加証の販売について</a>
+        </div>
+        <p class="v-note">在庫と値段は各販売ページで確かめてください。転売のリストバンドは買わないでください。</p>
+      </article>
+      <article class="v rv" style="--d:.08s">
+        <p class="v-k">天気</p>
+        <h4>12月31日の東京の天気予報</h4>
+        <div class="wx" id="wx" aria-live="polite">
+          <p class="wx-wait">気象庁の週間天気予報から読み込んでいます。</p>
+        </div>
+        <p class="v-note">気象庁の週間天気予報（東京）を表示しています。予報は1週間ほど前から出ます。<a href="https://www.jma.go.jp/bosai/forecast/" target="_blank" rel="noopener">気象庁の天気予報</a></p>
+      </article>
+      <article class="v rv" style="--d:.12s">
+        <p class="v-k">服装と体調</p>
+        <h4>外は寒く、中は暑くなりがちです</h4>
+        <ul class="v-list">
+          <li>待機列や移動のある外は冷えるので、防寒着で来てください。</li>
+          <li>会場の中は暖房や人の熱気で暑くなるので、脱いで調節できる服装がおすすめです。</li>
+          <li>人が多く集まるので、マスクや手洗いなど、感染症対策をしっかりしてください。</li>
+          <li>体調が悪い時や熱がある時は、無理をせず来場を控えてください（公式のお願いです）。</li>
+        </ul>
+      </article>
+      <article class="v rv" style="--d:.16s">
+        <p class="v-k">地図</p>
+        <h4>地図は印刷か保存をしておくと安心です</h4>
+        <p>会場では人が多く、電波がつながりにくいことがあります。このページの会場の図やWebカタログの配置図は、印刷するかスクリーンショットで保存しておくのがおすすめです。</p>
+        <div class="v-btns"><a class="pill" href="#map">会場の図を見る</a></div>
+      </article>
+    </div>
+    <h4 class="v-links-h rv">参考リンク</h4>
+    <ul class="v-links rv">
+      <li><a href="https://www.comiket.co.jp/info-a/C109/C109EntryTicket2.html" target="_blank" rel="noopener">コミックマーケット109の入場について</a><span>コミケ公式</span></li>
+      <li><a href="https://www.comiket.co.jp/info-a/C109/C109EntryTicket4.html" target="_blank" rel="noopener">リストバンド型参加証の販売について</a><span>コミケ公式</span></li>
+      <li><a href="https://www.comiket.co.jp/info-a/C109/C109Info.html" target="_blank" rel="noopener">コミックマーケット109（及び今後の開催）のご案内</a><span>コミケ公式</span></li>
+      <li><a href="https://www.comiket.co.jp/info-a/C109/C109CtlgNotes.pdf" target="_blank" rel="noopener">C109 冊子版カタログ諸注意ページ（PDF）</a><span>コミケ公式</span></li>
+      <li><a href="https://harenohi.comiket.co.jp/index.php/beginnersguide/generals/" target="_blank" rel="noopener">コミケ初心者ガイド 一般参加編</a><span>コミケ公式</span></li>
+      <li><a href="https://www.comiket.co.jp/FAQ.html" target="_blank" rel="noopener">コミックマーケット FAQ</a><span>コミケ公式</span></li>
+      <li><a href="https://webcatalog.circle.ms/" target="_blank" rel="noopener">コミケWebカタログ</a><span>配置図・サークル情報</span></li>
+      <li><a href="https://www.bigsight.jp/visitor/access/" target="_blank" rel="noopener">交通アクセス</a><span>東京ビッグサイト</span></li>
+    </ul>
   </div>
 </section>
 
 <!-- 9. 告知動画（ニコニコ動画。公開したら iframe に替える） -->
 <section class="feature" id="movie">
   <div class="wrap">
-    <p class="fno rv">08 — MOVIE</p>
+    <p class="fno rv">09 — MOVIE</p>
     <p class="fword rv" aria-hidden="true">Movie</p>
     <h3 class="rv">告知動画</h3>
     <div class="movie rv">
@@ -352,7 +411,7 @@
 <!-- 10. 既刊（Aku さんの指定の2冊。書名・発行日は各 PDF の表紙と奥付から） -->
 <section class="feature alt" id="backlist">
   <div class="wrap">
-    <p class="fno rv">09 — BACKLIST</p>
+    <p class="fno rv">10 — BACKLIST</p>
     <p class="fword rv" aria-hidden="true">Backlist</p>
     <h3 class="rv">既刊</h3>
     <div class="bks2">
@@ -437,6 +496,6 @@
   <div style="margin-top:.45rem">© 2026 Aku ／ <a href="../">プロフィールページ</a></div>
 </footer>
 
-<script src="karaage.js?v=20261221b"></script>
+<script src="karaage.js?v=20261221c"></script>
 </body>
 </html>

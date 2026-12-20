@@ -93,6 +93,31 @@
     if (narrow.addEventListener) narrow.addEventListener('change', fit); else narrow.addListener(fit);
   }
 
+  /* 12月31日の東京の天気（気象庁の週間天気予報。範囲に入るまでは案内だけ） */
+  var wx = $('#wx');
+  if (wx && window.fetch) {
+    var DAY = '2026-12-31';
+    var say = function (t) { wx.innerHTML = '<p class="wx-wait">' + t + '</p>'; };
+    var kind = function (code) {
+      var c = String(code).charAt(0);
+      return c === '1' ? ['☀', '晴れ'] : c === '2' ? ['☁', 'くもり'] : c === '3' ? ['☂', '雨'] : c === '4' ? ['❄', '雪'] : ['・', '不明'];
+    };
+    fetch('https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json')
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) {
+        var week = d[1].timeSeries;
+        var i = week[0].timeDefines.findIndex(function (t) { return t.indexOf(DAY) === 0; });
+        if (i < 0) { say('まだ予報の範囲に入っていません。12月24日ごろから、ここに予報が出ます。'); return; }
+        var area = week[0].areas[0], temp = week[1].areas[0];
+        var k = kind(area.weatherCodes[i]);
+        var pop = area.pops && area.pops[i] !== '' ? area.pops[i] + '%' : '－';
+        var lo = temp.tempsMin[i] || '－', hi = temp.tempsMax[i] || '－';
+        wx.innerHTML = '<div class="wx-day"><span class="wx-ic" aria-hidden="true">' + k[0] + '</span><div><p class="wx-t">' + k[1] +
+          '</p><p class="wx-s">降水確率 <b>' + pop + '</b>　最高 <b>' + hi + '℃</b>　最低 <b>' + lo + '℃</b></p></div></div>';
+      })
+      .catch(function () { say('予報を読み込めませんでした。下のリンクから気象庁の予報を見てください。'); });
+  }
+
   /* ── 試し読み：右綴じ。見開きは右が偶数ページ、左が奇数ページ ── */
   // data-dir＝画像の置き場所、data-n＝枚数、data-ratio＝縦横比、data-spread＝見開きの組み（"1|2,3|4,5"）
   function initReader(R) {
