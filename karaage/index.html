@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="karaage.css">
+<link rel="stylesheet" href="karaage.css?v=20261221">
 </head>
 <body>
 
@@ -24,9 +24,9 @@
   <a class="kn-brand" href="#top">毎食唐揚</a>
   <ul class="kn-links">
     <li><a href="#about">概要</a></li>
-    <li><a href="#tech">解説の中身</a></li>
     <li><a href="#story">あらすじ</a></li>
     <li><a href="#for">こんな人に</a></li>
+    <li><a href="#tech">解説の中身</a></li>
     <li><a href="#sample">試し読み</a></li>
     <li><a href="#map">会場</a></li>
     <li><a href="#event">頒布</a></li>
@@ -95,95 +95,10 @@
   </div>
 </section>
 
-<!-- 2. 技術面の解説で扱うこと（本文の見出しから） -->
-<section class="feature alt" id="tech">
-  <div class="wrap">
-    <p class="fno rv">02 — INSIDE</p>
-    <p class="fword rv" aria-hidden="true">Inside</p>
-    <h3 class="rv">技術面の解説で扱うこと</h3>
-      <p class="desc rv">章ごとの【ＡＩ解説】・ＴＩＰＳ・【実例】の見出しを、そのまま並べました。</p>
-    <ul class="kw rv" aria-label="主な話題">
-      <li>設計書と壁打ち</li><li>バックアップとGit</li><li>エラー相談の３点セット</li><li>合格基準とペルソナ確認</li>
-      <li>ＡＩエージェントとハーネス</li><li>自動承認（auto mode）</li><li>コンテキスト管理</li><li>ローカルＡＩとＲＡＧ</li>
-      <li>ＭｏＥと量子化</li><li>権利関係</li><li>実機デバッグ</li><li>Google Play公開の６ステップ</li><li>ＨＩＴＬ</li>
-    </ul>
-    <div class="tcs">
-        <article class="tc rv" style="--d:0.00s">
-          <p class="tc-ch"><span>プロローグ</span>アンコールのあとで</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>ＡＩの中身と、できること</h4>
-          <ul class="tc-ai"><li>この本でいうＡＩの範囲</li><li>みんな、ＡＩを何に使っているのか</li><li>ＬＬＭは次の言葉を選んでいるだけ</li><li>全てＡＩに任せて良いわけではない</li></ul>
-          <p class="tc-k">ＴＩＰＳ</p>
-          <ul class="tc-tips"><li>始める前に用意するもの</li><li>本当に作る必要があるか、先に考える</li><li>丸投げしないで、先に設計する</li><li>思ったことを、そのまま伝えて壁打ちする</li><li>設計書は絶対に必要</li><li>バックアップをとっておく</li><li>サイトの中身と、公開の仕組み</li></ul>
-          <p class="tc-ex"><span>実例</span>著者の最初のサイト</p>
-        </article>
-        <article class="tc rv" style="--d:0.08s">
-          <p class="tc-ch"><span>第１章</span>わたし達による、わたし達のサイト</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>品質をどう確保するのか</h4>
-          <ul class="tc-ai"><li>合格基準を先に決めておく</li><li>別のＡＩに役割（ペルソナ）を与えて確認</li><li>なぜＡＩはデバッグで的外れな答えを出すのか</li></ul>
-          <p class="tc-k">ＴＩＰＳ</p>
-          <ul class="tc-tips"><li>ＡＩに「確認する手段」まで作らせる</li><li>ＡＩにバグ潰しをさせる</li><li>エラーの相談は「３点セット」で渡す</li><li>GitとGitHubで、いつでも戻れるようにする</li></ul>
-          <p class="tc-ex"><span>実例</span>紹介ページ公開の裏側</p>
-        </article>
-        <article class="tc rv" style="--d:0.00s">
-          <p class="tc-ch"><span>第２章</span>今度はわたし一人で</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>ＡＩ活用について</h4>
-          <ul class="tc-ai"><li>ＡＩを使うと仕事はどのくらい速くなるのか</li><li>学ぶ場面では使い方で差が出る</li><li>ＡＩがあるからこそ学ぶ</li></ul>
-          <p class="tc-k">ＴＩＰＳ</p>
-          <ul class="tc-tips"><li>ＡＩの進捗管理</li><li>分かりやすいバージョン管理を</li></ul>
-        </article>
-        <article class="tc rv" style="--d:0.08s">
-          <p class="tc-ch"><span>第３章</span>わたしのための、わたしのツールを</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>エージェントの外側の仕組み</h4>
-          <ul class="tc-ai"><li>ＬＬＭは「脳」、手足となるのは「ハーネス」</li><li>コンテキスト管理と、再発防止策</li><li>エージェントに任せれば本当に速くなるのか</li><li>ＡＩをＡＰＩアクセスで使う際に気をつけること</li></ul>
-          <p class="tc-k">ＴＩＰＳ</p>
-          <ul class="tc-tips"><li>慣れたらエージェント型へ</li><li>主流のＡＩエージェントツール</li><li>自動承認（auto mode）に任せて良い理由と前提</li><li>間違いが起きたら、原因分析と再発防止をさせる</li><li>閑話休題、お金の話</li></ul>
-          <p class="tc-ex"><span>実例</span>ＡＩに任せる仕組み（ハーネス）</p>
-        </article>
-        <article class="tc rv" style="--d:0.00s">
-          <p class="tc-ch"><span>第４章</span>パソコンの中の相談相手</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>ローカルモデルの仕組み</h4>
-          <ul class="tc-ai"><li>２０２６年の主流ローカルモデルとＭｏＥ</li><li>圧縮形式（量子化）とファイルフォーマット</li><li>ＰＣの動きが鈍くなったら</li></ul>
-          <p class="tc-k">ＴＩＰＳ</p>
-          <ul class="tc-tips"><li>ローカルＡＩとクラウド型ＡＩの違い</li><li>ローカルＡＩを使う三つのメリット</li><li>ローカルＡＩの四つのデメリット</li><li>手元のメモから探させるコツ（ＲＡＧ）</li><li>ＡＩと創作をめぐる議論</li><li>ＡＩでの開発で最も大事なのは権利関係</li></ul>
-          <p class="tc-ex"><span>実例</span>ローカルＡＩを活用したアプリ</p>
-        </article>
-        <article class="tc rv" style="--d:0.08s">
-          <p class="tc-ch"><span>第５章</span>見たままの色を残したい</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>実機デバッグと画像の処理</h4>
-          <ul class="tc-ai"><li>実機デバッグ時の注意点</li><li>微細な処理をＡＩに任せるということ</li></ul>
-          <p class="tc-k">ＴＩＰＳ</p>
-          <ul class="tc-tips"><li>「なんか違う」を言葉に分解する</li><li>シミュレーションが通っても動くとは限らない</li><li>ＡＩに採点してもらいながら完成度を上げる</li></ul>
-          <p class="tc-ex"><span>実例</span>ＡＫ ＣＡＭＥＲＡ</p>
-        </article>
-        <article class="tc rv" style="--d:0.00s">
-          <p class="tc-ch"><span>第６章</span>ファンも巻き込んで</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>アプリを公開する前の確認</h4>
-          <ul class="tc-ai"><li>ＡＫ ＣＡＭＥＲＡでの実例</li></ul>
-          <p class="tc-k">ＴＩＰＳ</p>
-          <ul class="tc-tips"><li>問題の多くは分割・整理すれば簡単</li><li>アプリストアで公開する前に確認すべき視点</li><li>Google Playで公開するまでの６ステップ</li></ul>
-          <p class="tc-ex"><span>実例</span>テスターさんと作ったアプリ</p>
-        </article>
-        <article class="tc rv" style="--d:0.08s">
-          <p class="tc-ch"><span>終章</span>年末ライブに向けて</p>
-          <p class="tc-k">ＡＩ解説</p>
-          <h4>ＡＩ時代の人間の価値</h4>
-          <ul class="tc-ai"><li>ＨＩＴＬとは何か</li><li>どこを自動化し、どこを人間が担当するのか</li><li>錆びない「自分自身の感性」を磨く</li></ul>
-        </article>
-    </div>
-  </div>
-</section>
-
-<!-- 3. あらすじ（表紙 docx の表4の文） -->
+<!-- 2. あらすじ（表紙 docx の表4の文） -->
 <section class="story" id="story">
   <div class="wrap">
-    <p class="fno rv">03 — STORY</p>
+    <p class="fno rv">02 — STORY</p>
     <h2 class="rv">「コードが書けなくても、<br>アプリは作れる？」</h2>
     <div class="body">
       <p class="rv">異星人の姉妹・IAとONEが、AIを相棒に0からアプリ公開まで挑む1年の記録。</p>
@@ -209,10 +124,10 @@
 
 <div class="bigword" aria-hidden="true"><span>Maishoku Karaage — Comic Market 109 — Maishoku Karaage — Comic Market 109 —</span></div>
 
-<!-- 4. どんな人向けか（案。Aku さんの確認待ち） -->
-<section class="feature" id="for">
+<!-- 3. どんな人向けか -->
+<section class="feature alt" id="for">
   <div class="wrap">
-    <p class="fno rv">04 — FOR YOU</p>
+    <p class="fno rv">03 — FOR YOU</p>
     <p class="fword rv" aria-hidden="true">For you</p>
     <h3 class="rv">こんな人に読んでほしい本です</h3>
       <div class="who">
@@ -222,6 +137,31 @@
         <div class="w rv" style="--d:.24s"><span class="n">04</span><b>ＩＡとＯＮＥが好きな人</b><p>異星人の姉妹が、ＡＩを相棒にサイト、ツール、カメラアプリへと挑む1年の物語です。</p></div>
       </div>
     <div class="btns rv" style="margin-top:2rem"><a class="pill gold" href="#sample">まずは試し読み</a></div>
+  </div>
+</section>
+
+<!-- 4. 技術面の解説で扱うこと（本文の見出しから） -->
+<section class="feature" id="tech">
+  <div class="wrap">
+    <p class="fno rv">04 — INSIDE</p>
+    <p class="fword rv" aria-hidden="true">Inside</p>
+    <h3 class="rv">技術面の解説で扱うこと</h3>
+      <p class="desc rv">章ごとのＡＩ解説のテーマと、主な話題です。</p>
+    <ol class="tl rv" aria-label="章ごとのＡＩ解説">
+      <li><span>プロローグ</span>ＡＩの中身と、できること</li>
+      <li><span>第１章</span>品質をどう確保するのか</li>
+      <li><span>第２章</span>ＡＩ活用について</li>
+      <li><span>第３章</span>エージェントの外側の仕組み</li>
+      <li><span>第４章</span>ローカルモデルの仕組み</li>
+      <li><span>第５章</span>実機デバッグと画像の処理</li>
+      <li><span>第６章</span>アプリを公開する前の確認</li>
+      <li><span>終章</span>ＡＩ時代の人間の価値</li>
+    </ol>
+    <ul class="kw rv" style="margin-top:1.6rem" aria-label="主な話題">
+      <li>設計書と壁打ち</li><li>バックアップとGit</li><li>エラー相談の３点セット</li><li>合格基準とペルソナ確認</li>
+      <li>ＡＩエージェントとハーネス</li><li>自動承認（auto mode）</li><li>コンテキスト管理</li><li>ローカルＡＩとＲＡＧ</li>
+      <li>ＭｏＥと量子化</li><li>権利関係</li><li>実機デバッグ</li><li>Google Play公開の６ステップ</li><li>ＨＩＴＬ</li>
+    </ul>
   </div>
 </section>
 
@@ -269,6 +209,29 @@
     <h3 class="rv">東京ビッグサイト 南1ホール m32a</h3>
     <div class="map rv">
       <svg class="map-svg" viewBox="0 0 820 440" role="img" aria-labelledby="mapT mapD">
+<style>/* CSS が読めない時も地図が崩れないよう、図の中にも同じ指定を置く */
+.map-svg { display: block; width: 100%; height: auto; }
+.map-svg .bld rect, .map-svg .bld path:not(.road) { fill: rgba(255, 255, 255, .05); stroke: rgba(255, 255, 255, .3); stroke-width: 1.2; }
+.map-svg text { font-family: 'Noto Sans JP', sans-serif; fill: #bdb7cc; font-size: 17px; letter-spacing: .08em; }
+.map-svg text.sm { font-size: 13px; }
+.map-svg .road { fill: none; stroke: rgba(255, 255, 255, .22); stroke-width: 2; stroke-dasharray: 4 6; }
+.map-svg .south { fill: rgba(242, 166, 90, .16); stroke: url(#gS); stroke-width: 2.2; }
+.map-svg .south-t { fill: #fff; font-size: 19px; font-weight: 500; }
+.map-svg .south-s { fill: #f6d2b0; font-size: 15px; }
+.map-svg .pin-ring { fill: rgba(242, 166, 90, .35); stroke: #f2a65a; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ping 2.2s ease-out infinite; }
+@keyframes ping { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.9); opacity: 0; } }
+.map-svg .lead { fill: none; stroke: #f2a65a; stroke-width: 1.5; }
+.map-svg .tag { fill: rgba(12, 11, 31, .92); stroke: url(#gS); stroke-width: 1.5; }
+.map-svg .tag-k { fill: #bdb7cc; font-size: 14px; }
+.map-svg .tag-v { fill: #fff; font-family: 'DM Sans', sans-serif; font-size: 30px; font-weight: 500; letter-spacing: .02em; }
+.map-svg .tag-s { fill: #f6d2b0; font-size: 14px; }
+.map-svg .north path { fill: #bdb7cc; } .map-svg .north text { font-family: 'DM Mono', monospace; font-size: 12px; }
+@media (max-width: 600px) {
+  .map-svg text { font-size: 24px; } .map-svg text.sm { font-size: 19px; }
+  .map-svg .south-t { font-size: 27px; } .map-svg .south-s { font-size: 22px; }
+  .map-svg .tag-k, .map-svg .tag-s { font-size: 19px; } .map-svg .tag-v { font-size: 36px; }
+}
+</style>
           <title id="mapT">東京ビッグサイトの簡単な配置図</title>
           <desc id="mapD">西展示棟の南に南展示棟があり、その南1ホールのmブロック32aが毎食唐揚のスペースです。東展示棟は会議棟の東側にあります。配置はおおまかな目安です。</desc>
           <defs>
@@ -442,6 +405,6 @@
   <div style="margin-top:.45rem">© 2026 Aku ／ <a href="../">プロフィールページ</a></div>
 </footer>
 
-<script src="karaage.js"></script>
+<script src="karaage.js?v=20261221"></script>
 </body>
 </html>

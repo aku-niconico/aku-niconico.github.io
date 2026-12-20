@@ -295,6 +295,10 @@ footer .rule { width: 40px; height: 1px; margin: .9rem auto; background: var(--g
 .draft .desc { margin-top: 0; }
 
 /* 解説の中身 */
+.tl { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.4rem; margin-top: 1.6rem; border-top: 1px solid var(--line); }
+@media (max-width: 760px) { .tl { grid-template-columns: 1fr; } }
+.tl li { display: flex; align-items: baseline; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--line); font-family: 'Noto Serif JP', serif; font-size: 1rem; color: #fff; line-height: 1.6; }
+.tl span { flex: 0 0 5.4em; font-size: .8rem; color: var(--peach); letter-spacing: .06em; white-space: nowrap; }
 .kw { list-style: none; display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1.8rem; }
 .kw li { font-size: .8rem; color: #fff; padding: .34rem .85rem; border-radius: 999px; border: 1px solid rgba(242, 166, 90, .45); background: rgba(242, 166, 90, .07); }
 .tcs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: clamp(1.8rem, 4vw, 2.6rem); background: var(--line); border: 1px solid var(--line); }
@@ -330,7 +334,7 @@ footer .rule { width: 40px; height: 1px; margin: .9rem auto; background: var(--g
 .map-svg .south { fill: rgba(242, 166, 90, .16); stroke: url(#gS); stroke-width: 2.2; }
 .map-svg .south-t { fill: #fff; font-size: 19px; font-weight: 500; }
 .map-svg .south-s { fill: #f6d2b0; font-size: 15px; }
-.map-svg .pin-ring { fill: rgba(242, 166, 90, .35); stroke: #f2a65a; stroke-width: 2; transform-origin: center; animation: ping 2.2s ease-out infinite; }
+.map-svg .pin-ring { fill: rgba(242, 166, 90, .35); stroke: #f2a65a; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ping 2.2s ease-out infinite; }
 @keyframes ping { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(1.9); opacity: 0; } }
 .map-svg .lead { fill: none; stroke: #f2a65a; stroke-width: 1.5; }
 .map-svg .tag { fill: rgba(12, 11, 31, .92); stroke: url(#gS); stroke-width: 1.5; }
