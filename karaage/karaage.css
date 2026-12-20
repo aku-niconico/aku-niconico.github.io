@@ -270,6 +270,28 @@ body.reading { overflow: hidden; }
   .t-main { border-right: 0; border-bottom: 1px dashed rgba(255, 255, 255, .3); }
 }
 
+
+/* 概要の下の二次創作の注記 */
+.about-note { margin-top: clamp(1.6rem, 4vw, 2.2rem); padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: 6px; background: rgba(255, 255, 255, .02); }
+.about-note .an-h { font-size: .82rem; color: #fff; letter-spacing: .04em; }
+.about-note p:not(.an-h) { margin-top: .5rem; font-size: .78rem; color: var(--mute); line-height: 1.9; }
+.endblock p + p { margin-top: .6rem; }
+/* 既刊の下の動画 */
+.mv2-h { margin-top: clamp(2.2rem, 5vw, 3rem); font-size: 1rem; font-weight: 500; color: #fff; }
+.mv2 { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 2.4vw, 1.6rem); margin-top: .8rem; }
+@media (max-width: 760px) { .mv2 { grid-template-columns: 1fr; } }
+.mv2-f { position: relative; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: #000; border: 1px solid var(--line); }
+.mv2-f iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.mv2 figcaption { margin-top: .5rem; font-size: .84rem; line-height: 1.6; }
+.mv2 figcaption a { color: #ece8f2; text-decoration: none; }
+.mv2 figcaption a:hover { color: var(--peach); }
+
+/* スマホ幅では埋め込みが視聴ページへ飛ぶので、サムネイルのリンクにする */
+.mv2-sp { display: none; position: relative; aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: #000; }
+.mv2-sp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mv2-play { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: rgba(0, 0, 0, .6); border: 2px solid #fff; }
+.mv2-play::after { content: ""; position: absolute; left: 22px; top: 16px; border-style: solid; border-width: 12px 0 12px 19px; border-color: transparent transparent transparent #fff; }
+@media (max-width: 760px) { .mv2-f { display: none; } .mv2-sp { display: block; } }
 /* ── 終わりのブロック ── */
 .endblock { padding: clamp(3.4rem, 8vw, 5.4rem) 0; border-top: 1px solid var(--line); }
 .endblock h2 { color: #fff; font-weight: 400; font-size: clamp(1.2rem, 3vw, 1.5rem); margin-bottom: .7rem; }
