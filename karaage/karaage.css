@@ -399,16 +399,3 @@ a.lk:hover { border-color: var(--peach); }
   .book, .hero-text > *, .map-svg .pin-ring, .scue::after, .eyebrow .dot, .hero-stars i { animation: none; opacity: 1; transform: none; }
   .hero-stars i { opacity: .6; }
 }
-
-/* ── 既刊（感想の欄の下） ── */
-.backlist { padding: clamp(3.4rem, 8vw, 5.4rem) 0; border-top: 1px solid var(--line); background: var(--night-2); }
-.backlist h2 { color: #fff; font-weight: 400; font-size: clamp(1.2rem, 3vw, 1.5rem); margin: .4rem 0 .7rem; }
-.bl-lead { color: #cbc5d9; font-size: .92rem; line-height: 1.95; max-width: 42em; }
-.bl-grid { list-style: none; display: grid; gap: 1rem; margin-top: 1.6rem; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
-.bk { display: block; text-decoration: none; color: inherit; }
-.bk-img { display: block; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 6px; background: rgba(255, 255, 255, .06); border: 1px solid var(--line); }
-.bk-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--ease); }
-.bk:hover .bk-img img { transform: scale(1.05); }
-.bk-t { display: block; margin-top: .55rem; color: #e6e1ef; font-size: .84rem; line-height: 1.6; }
-.bk-p { display: block; color: var(--peach); font-size: .78rem; margin-top: .15rem; }
-.backlist .btns { margin-top: 1.6rem; }
