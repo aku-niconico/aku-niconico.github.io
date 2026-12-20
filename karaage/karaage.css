@@ -375,6 +375,22 @@ body.reading { overflow: hidden; }
 .fv:disabled { cursor: default; }
 .fv:disabled:not(.on) { opacity: .55; }
 .fv-msg { margin-top: .5rem; min-height: 1.2em; font-size: .8rem; color: var(--peach); }
+/* 損益分岐点の小コラム */
+.be { margin-top: clamp(1.2rem, 3vw, 1.8rem); padding: clamp(1.2rem, 3vw, 1.8rem); border: 1px dashed rgba(224, 96, 142, .55); border-radius: 10px; }
+.be h4 { margin-top: .35rem; color: #fff; font-weight: 500; font-size: 1.05rem; line-height: 1.7; }
+.be-tbl { width: 100%; max-width: 560px; margin-top: .9rem; border-collapse: collapse; font-size: .84rem; }
+.be-tbl th, .be-tbl td { padding: .45rem .5rem; border-bottom: 1px solid var(--line); text-align: left; color: #ece8f2; font-weight: 400; }
+.be-tbl td { text-align: right; font-family: 'DM Mono', monospace; white-space: nowrap; }
+.be-tbl small { display: block; font-size: .72rem; color: var(--mute); }
+.be-tbl tfoot th, .be-tbl tfoot td { border-bottom: 0; color: #fff; font-weight: 500; font-size: .95rem; }
+.be-sum { margin-top: 1rem; display: grid; gap: .45rem; }
+.be-sum p { color: #fff; font-size: .92rem; line-height: 1.85; }
+.be-sum b { font-family: 'DM Mono', monospace; font-weight: 400; font-size: 1.7rem; margin: 0 .1rem; background: linear-gradient(135deg, #e0608e, #f3a65a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.be-sum span { color: #cbc5d9; font-size: .84rem; margin-left: .3rem; }
+.be h4, .be-sum p, .be-tbl th { word-break: auto-phrase; }
+.be-tbl .be-g th { padding-top: 1rem; color: #f3a65a; font-size: .78rem; letter-spacing: .08em; border-bottom: 1px solid rgba(243, 166, 90, .4); }
+.be-tbl .be-sub th, .be-tbl .be-sub td { color: #fff; font-weight: 500; }
+.be-sum i { font-style: normal; white-space: nowrap; }
 /* 遠征の予告 */
 .trip { margin-top: 1.2rem; padding: 1rem 1.2rem; border-left: 3px solid var(--peach); background: rgba(243, 166, 90, .06); border-radius: 0 6px 6px 0; }
 .trip-k { font-family: 'DM Mono', monospace; font-size: .72rem; letter-spacing: .2em; color: var(--peach); }
