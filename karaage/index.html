@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="karaage.css?v=20261221">
+<link rel="stylesheet" href="karaage.css?v=20261221b">
 </head>
 <body>
 
@@ -206,9 +206,10 @@
   <div class="wrap">
     <p class="fno rv">06 — MAP</p>
     <p class="fword rv" aria-hidden="true">Map</p>
-    <h3 class="rv">東京ビッグサイト 南1ホール m32a</h3>
-    <div class="map rv">
-      <svg class="map-svg" viewBox="0 0 820 440" role="img" aria-labelledby="mapT mapD">
+    <h3 class="rv">東京ビッグサイト 南1・2ホール m32a</h3>
+    <p class="map-cap rv"><span>1</span>駅から南1の入口へ</p>
+    <div class="map ov rv">
+      <svg class="map-svg" viewBox="0 0 640 540" role="img" aria-labelledby="mapT mapD">
 <style>/* CSS が読めない時も地図が崩れないよう、図の中にも同じ指定を置く */
 .map-svg { display: block; width: 100%; height: auto; }
 .map-svg .bld rect, .map-svg .bld path:not(.road) { fill: rgba(255, 255, 255, .05); stroke: rgba(255, 255, 255, .3); stroke-width: 1.2; }
@@ -227,47 +228,78 @@
 .map-svg .tag-s { fill: #f6d2b0; font-size: 14px; }
 .map-svg .north path { fill: #bdb7cc; } .map-svg .north text { font-family: 'DM Mono', monospace; font-size: 12px; }
 @media (max-width: 600px) {
+  .map-svg .ltr { font-size: 30px; } .map-svg .door text { font-size: 18px; } .ov .map-svg .south-t { font-size: 22px; }
   .map-svg text { font-size: 24px; } .map-svg text.sm { font-size: 19px; }
   .map-svg .south-t { font-size: 27px; } .map-svg .south-s { font-size: 22px; }
   .map-svg .tag-k, .map-svg .tag-s { font-size: 19px; } .map-svg .tag-v { font-size: 36px; }
 }
+.map-svg .route { fill: none; stroke: #f2a65a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 12; animation: march 1.2s linear infinite; }
+@keyframes march { to { stroke-dashoffset: -14; } }
+.map-svg .stn rect { fill: rgba(12, 11, 31, .9); stroke: rgba(255, 255, 255, .35); stroke-width: 1.2; }
+.map-svg .stn-k { fill: #bdb7cc; font-size: 15px; } .map-svg .stn-v { fill: #fff; font-size: 21px; font-weight: 500; }
+.map-svg .door rect { fill: #f2a65a; } .map-svg .door text { fill: #1a1030; font-size: 16px; font-weight: 700; letter-spacing: 0; }
+.map-svg .step circle { fill: #e2679a; } .map-svg .step text { fill: #fff; font-family: 'DM Mono', monospace; font-size: 17px; font-weight: 700; letter-spacing: 0; }
+.map-svg .hall { fill: rgba(255, 255, 255, .03); stroke: rgba(255, 255, 255, .3); stroke-width: 1.5; }
+.map-svg .isl { fill: rgba(255, 255, 255, .08); stroke: rgba(255, 255, 255, .22); stroke-width: 1; }
+.map-svg .isl.hit { fill: rgba(242, 166, 90, .25); stroke: #f2a65a; stroke-width: 1.6; }
+.map-svg .ltr { fill: #8f88a6; font-family: 'DM Sans', sans-serif; font-size: 22px; letter-spacing: 0; } .map-svg .ltr.hitl { fill: #f2a65a; font-weight: 700; }
 </style>
-          <title id="mapT">東京ビッグサイトの簡単な配置図</title>
-          <desc id="mapD">西展示棟の南に南展示棟があり、その南1ホールのmブロック32aが毎食唐揚のスペースです。東展示棟は会議棟の東側にあります。配置はおおまかな目安です。</desc>
+          <title id="mapT">駅から南1・2ホールの入口までの道順</title>
+          <desc id="mapD">ゆりかもめの東京ビッグサイト駅、またはりんかい線の国際展示場駅から会場のエントランスへ。そこから西1・2ホールの横の通路を進み、南1・2ホールの南1の入口から入ります。</desc>
           <defs>
             <linearGradient id="gS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2679a"/><stop offset="1" stop-color="#f2a65a"/></linearGradient>
             <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
-            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.05)"/></pattern>
           </defs>
-          <rect x="0" y="0" width="820" height="440" fill="url(#grid)"/>
+          <g class="stn" transform="translate(20 24)"><rect width="262" height="70" rx="10"/><text x="20" y="28" class="stn-k">ゆりかもめ</text><text x="20" y="56" class="stn-v">東京ビッグサイト駅</text></g>
+          <g class="stn" transform="translate(20 112)"><rect width="262" height="70" rx="10"/><text x="20" y="28" class="stn-k">りんかい線</text><text x="20" y="56" class="stn-v">国際展示場駅</text></g>
+          <path d="M282 59 H320 Q340 59 340 79 V236" class="route"/>
+          <path d="M282 147 H320" class="route"/>
           <g class="bld">
-            <rect x="70" y="56" width="240" height="132" rx="6"/>
-            <text x="190" y="128" text-anchor="middle">西展示棟</text>
-            <path d="M372 92 L436 92 L420 150 L388 150 Z"/>
-            <text x="404" y="178" text-anchor="middle" class="sm">会議棟</text>
-            <rect x="480" y="56" width="290" height="250" rx="6"/>
-            <text x="565" y="186" text-anchor="middle">東展示棟</text>
-            <path d="M310 122 H372 M436 122 H480" class="road"/>
+            <path d="M296 230 L384 230 L366 276 L314 276 Z"/>
+            <rect x="250" y="282" width="180" height="62" rx="8"/>
+            <text x="340" y="321" text-anchor="middle">エントランス</text>
+            <rect x="80" y="380" width="250" height="120" rx="8"/>
+            <text x="205" y="446" text-anchor="middle">西1・2ホール</text>
           </g>
-          <rect x="62" y="222" width="256" height="148" rx="10" fill="url(#gS)" opacity=".35" filter="url(#glow)"/>
-          <rect x="70" y="230" width="240" height="132" rx="6" class="south"/>
-          <text x="190" y="282" text-anchor="middle" class="south-t">南展示棟</text>
-          <text x="190" y="310" text-anchor="middle" class="south-s">南1ホール</text>
-          <path d="M190 188 V230" class="road"/>
-          <g class="pin" transform="translate(190 336)">
-            <circle r="15" class="pin-ring"/><circle r="6" fill="#fff"/>
-          </g>
-          <path d="M206 336 H360 L384 360" class="lead"/>
-          <g transform="translate(384 330)">
-            <rect width="230" height="78" rx="8" class="tag"/>
-            <text x="18" y="30" class="tag-k">南1ホール</text>
-            <text x="18" y="62" class="tag-v">m32a</text>
-            <text x="120" y="62" class="tag-s">毎食唐揚</text>
-          </g>
-          <g transform="translate(760 392)" class="north"><path d="M0 -22 L8 0 L0 -5 L-8 0 Z"/><text y="18" text-anchor="middle">N</text></g>
+          <path d="M340 344 V420 Q340 450 370 450 H418" class="route"/>
+          <rect x="412" y="374" width="222" height="152" rx="12" fill="url(#gS)" opacity=".3" filter="url(#glow)"/>
+          <rect x="420" y="382" width="206" height="136" rx="8" class="south"/>
+          <text x="543" y="440" text-anchor="middle" class="south-t">南1・2ホール</text>
+          <g class="door"><rect x="404" y="430" width="44" height="40" rx="3"/><text x="426" y="456" text-anchor="middle">南1</text></g>
+          <g class="step" transform="translate(300 124)"><circle r="16"/><text y="6" text-anchor="middle">1</text></g>
+          <g class="step" transform="translate(456 313)"><circle r="16"/><text y="6" text-anchor="middle">2</text></g>
+          <text x="476" y="319" class="sm">エントランスへ</text>
+          <g class="step" transform="translate(372 404)"><circle r="16"/><text y="6" text-anchor="middle">3</text></g>
+          <text x="352" y="370" class="sm" text-anchor="end">西1・2ホールの横を通る</text>
+          <g class="step" transform="translate(426 496)"><circle r="16"/><text y="6" text-anchor="middle">4</text></g>
+          <text x="543" y="482" text-anchor="middle" class="south-s">南1から入る</text>
         </svg>
     </div>
-    <p class="note2 rv">簡単な配置図です。建物の形・縮尺・ホール内の位置は目安です。正確な位置は、コミケWebカタログの配置図で確かめてください。</p>
+    <p class="map-cap rv"><span>2</span>南1から入ったら、m32a へ</p>
+    <div class="map rv">
+      <svg class="map-svg" viewBox="130 60 1030 830" data-vb="130 60 1030 830" data-vb-sp="140 60 560 830" role="img" aria-labelledby="hallT hallD">
+          <title id="hallT">南1・2ホールの簡単な配置図</title>
+          <desc id="hallD">机の島が t から b まで並び、m の島の真ん中のブロックの左側、上から2番目が m32 です。南1の入口から、n と m の島の間の通路を進みます。</desc>
+          <rect class="hall" x="145" y="90" width="995" height="775" rx="6"/>
+          <rect class="isl" x="177" y="160" width="26" height="152" rx="2"/><rect class="isl" x="177" y="362" width="26" height="156" rx="2"/><rect class="isl" x="177" y="568" width="26" height="204" rx="2"/><text class="ltr" x="190" y="348" text-anchor="middle">t</text><text class="ltr" x="190" y="554" text-anchor="middle">t</text><rect class="isl" x="225" y="160" width="26" height="152" rx="2"/><rect class="isl" x="225" y="362" width="26" height="156" rx="2"/><rect class="isl" x="225" y="568" width="26" height="204" rx="2"/><text class="ltr" x="238" y="348" text-anchor="middle">s</text><text class="ltr" x="238" y="554" text-anchor="middle">s</text><rect class="isl" x="272" y="160" width="26" height="152" rx="2"/><rect class="isl" x="272" y="362" width="26" height="156" rx="2"/><rect class="isl" x="272" y="568" width="26" height="204" rx="2"/><text class="ltr" x="285" y="348" text-anchor="middle">r</text><text class="ltr" x="285" y="554" text-anchor="middle">r</text><rect class="isl" x="321" y="160" width="26" height="152" rx="2"/><rect class="isl" x="321" y="362" width="26" height="156" rx="2"/><rect class="isl" x="321" y="568" width="26" height="204" rx="2"/><text class="ltr" x="334" y="348" text-anchor="middle">q</text><text class="ltr" x="334" y="554" text-anchor="middle">q</text><rect class="isl" x="367" y="160" width="26" height="152" rx="2"/><rect class="isl" x="367" y="362" width="26" height="156" rx="2"/><rect class="isl" x="367" y="568" width="26" height="204" rx="2"/><text class="ltr" x="380" y="348" text-anchor="middle">p</text><text class="ltr" x="380" y="554" text-anchor="middle">p</text><rect class="isl" x="417" y="160" width="26" height="152" rx="2"/><rect class="isl" x="417" y="362" width="26" height="156" rx="2"/><rect class="isl" x="417" y="568" width="26" height="204" rx="2"/><text class="ltr" x="430" y="348" text-anchor="middle">o</text><text class="ltr" x="430" y="554" text-anchor="middle">o</text><rect class="isl" x="465" y="160" width="26" height="152" rx="2"/><rect class="isl" x="465" y="362" width="26" height="156" rx="2"/><rect class="isl" x="465" y="568" width="26" height="204" rx="2"/><text class="ltr" x="478" y="348" text-anchor="middle">n</text><text class="ltr" x="478" y="554" text-anchor="middle">n</text><rect class="isl hit" x="510" y="160" width="26" height="152" rx="2"/><rect class="isl hit" x="510" y="362" width="26" height="156" rx="2"/><rect class="isl hit" x="510" y="568" width="26" height="204" rx="2"/><text class="ltr hitl" x="523" y="348" text-anchor="middle">m</text><text class="ltr hitl" x="523" y="554" text-anchor="middle">m</text><rect class="isl" x="559" y="160" width="26" height="152" rx="2"/><rect class="isl" x="559" y="362" width="26" height="156" rx="2"/><rect class="isl" x="559" y="568" width="26" height="204" rx="2"/><text class="ltr" x="572" y="348" text-anchor="middle">l</text><text class="ltr" x="572" y="554" text-anchor="middle">l</text><rect class="isl" x="609" y="160" width="26" height="152" rx="2"/><rect class="isl" x="609" y="362" width="26" height="156" rx="2"/><rect class="isl" x="609" y="568" width="26" height="204" rx="2"/><text class="ltr" x="622" y="348" text-anchor="middle">k</text><text class="ltr" x="622" y="554" text-anchor="middle">k</text><rect class="isl" x="657" y="160" width="26" height="152" rx="2"/><rect class="isl" x="657" y="362" width="26" height="156" rx="2"/><rect class="isl" x="657" y="568" width="26" height="204" rx="2"/><text class="ltr" x="670" y="348" text-anchor="middle">j</text><text class="ltr" x="670" y="554" text-anchor="middle">j</text><rect class="isl" x="705" y="160" width="26" height="152" rx="2"/><rect class="isl" x="705" y="362" width="26" height="156" rx="2"/><rect class="isl" x="705" y="568" width="26" height="204" rx="2"/><text class="ltr" x="718" y="348" text-anchor="middle">i</text><text class="ltr" x="718" y="554" text-anchor="middle">i</text><rect class="isl" x="753" y="160" width="26" height="152" rx="2"/><rect class="isl" x="753" y="362" width="26" height="156" rx="2"/><rect class="isl" x="753" y="568" width="26" height="204" rx="2"/><text class="ltr" x="766" y="348" text-anchor="middle">h</text><text class="ltr" x="766" y="554" text-anchor="middle">h</text><rect class="isl" x="802" y="160" width="26" height="152" rx="2"/><rect class="isl" x="802" y="362" width="26" height="156" rx="2"/><rect class="isl" x="802" y="568" width="26" height="204" rx="2"/><text class="ltr" x="815" y="348" text-anchor="middle">g</text><text class="ltr" x="815" y="554" text-anchor="middle">g</text><rect class="isl" x="849" y="160" width="26" height="152" rx="2"/><rect class="isl" x="849" y="362" width="26" height="156" rx="2"/><rect class="isl" x="849" y="568" width="26" height="204" rx="2"/><text class="ltr" x="862" y="348" text-anchor="middle">f</text><text class="ltr" x="862" y="554" text-anchor="middle">f</text><rect class="isl" x="897" y="160" width="26" height="152" rx="2"/><rect class="isl" x="897" y="362" width="26" height="156" rx="2"/><rect class="isl" x="897" y="568" width="26" height="204" rx="2"/><text class="ltr" x="910" y="348" text-anchor="middle">e</text><text class="ltr" x="910" y="554" text-anchor="middle">e</text><rect class="isl" x="947" y="160" width="26" height="152" rx="2"/><rect class="isl" x="947" y="362" width="26" height="156" rx="2"/><rect class="isl" x="947" y="568" width="26" height="204" rx="2"/><text class="ltr" x="960" y="348" text-anchor="middle">d</text><text class="ltr" x="960" y="554" text-anchor="middle">d</text><rect class="isl" x="997" y="160" width="26" height="152" rx="2"/><rect class="isl" x="997" y="362" width="26" height="156" rx="2"/><rect class="isl" x="997" y="568" width="26" height="204" rx="2"/><text class="ltr" x="1010" y="348" text-anchor="middle">c</text><text class="ltr" x="1010" y="554" text-anchor="middle">c</text><rect class="isl" x="1045" y="160" width="26" height="152" rx="2"/><rect class="isl" x="1045" y="362" width="26" height="156" rx="2"/><rect class="isl" x="1045" y="568" width="26" height="204" rx="2"/><text class="ltr" x="1058" y="348" text-anchor="middle">b</text><text class="ltr" x="1058" y="554" text-anchor="middle">b</text>
+          <g class="door"><rect x="336" y="78" width="54" height="40" rx="3"/><text x="363" y="104" text-anchor="middle">南1</text></g>
+          <g class="door"><rect x="348" y="836" width="54" height="40" rx="3"/><text x="375" y="862" text-anchor="middle">南1</text></g>
+          <g class="door"><rect x="833" y="78" width="54" height="40" rx="3"/><text x="860" y="104" text-anchor="middle">南2</text></g>
+          <g class="door"><rect x="833" y="836" width="54" height="40" rx="3"/><text x="860" y="862" text-anchor="middle">南2</text></g>
+          <path d="M363 118 V138 H500 V398" class="route"/>
+          <path d="M375 836 V800 H500 V398" class="route"/>
+          <rect x="510" y="387" width="13" height="22" fill="#fff"/>
+          <g class="pin" transform="translate(500 398)"><circle r="13" class="pin-ring"/><circle r="6" fill="#fff"/></g>
+          <path d="M488 398 H300 L286 410" class="lead"/>
+          <g transform="translate(150 410)">
+            <rect width="250" height="78" rx="8" class="tag"/>
+            <text x="16" y="30" class="tag-k">m の島 32番（a）</text>
+            <text x="16" y="62" class="tag-v">m32a</text>
+            <text x="132" y="62" class="tag-s">毎食唐揚</text>
+          </g>
+        </svg>
+    </div>
+    <p class="note2 rv">自分で描いた簡単な図で、建物の向き・距離・机の位置は目安です。当日は会場の誘導に従ってください。正確な位置は、コミケWebカタログの配置図で確かめてください。</p>
   </div>
 </section>
 
@@ -405,6 +437,6 @@
   <div style="margin-top:.45rem">© 2026 Aku ／ <a href="../">プロフィールページ</a></div>
 </footer>
 
-<script src="karaage.js?v=20261221"></script>
+<script src="karaage.js?v=20261221b"></script>
 </body>
 </html>

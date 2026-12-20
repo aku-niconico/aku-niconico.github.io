@@ -82,11 +82,13 @@
     });
   }
 
-  /* 会場の図：スマホでは東展示棟の右側を切って、南展示棟まわりを大きく見せる */
-  var map = $('.map-svg');
-  if (map) {
-    var narrow = window.matchMedia('(max-width: 600px)');
-    var fit = function () { map.setAttribute('viewBox', narrow.matches ? '50 40 600 384' : '0 0 820 440'); };
+  /* 会場の図：data-vb-sp があれば、スマホではその範囲に詰めて大きく見せる */
+  var narrow = window.matchMedia('(max-width: 600px)');
+  var maps = $$('.map-svg[data-vb-sp]');
+  var fit = function () {
+    maps.forEach(function (m) { m.setAttribute('viewBox', m.getAttribute(narrow.matches ? 'data-vb-sp' : 'data-vb')); });
+  };
+  if (maps.length) {
     fit();
     if (narrow.addEventListener) narrow.addEventListener('change', fit); else narrow.addListener(fit);
   }
