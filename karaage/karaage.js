@@ -82,10 +82,21 @@
     });
   }
 
+  /* 会場の図：スマホでは東展示棟の右側を切って、南展示棟まわりを大きく見せる */
+  var map = $('.map-svg');
+  if (map) {
+    var narrow = window.matchMedia('(max-width: 600px)');
+    var fit = function () { map.setAttribute('viewBox', narrow.matches ? '50 40 600 384' : '0 0 820 440'); };
+    fit();
+    if (narrow.addEventListener) narrow.addEventListener('change', fit); else narrow.addListener(fit);
+  }
+
   /* ── 試し読み：右綴じ。見開きは右が偶数ページ、左が奇数ページ ── */
-  var R = $('#reader');
-  if (!R) return;
-  var N = 30, RATIO = 1241 / 1760;
+  // data-dir＝画像の置き場所、data-n＝枚数、data-ratio＝縦横比、data-spread＝見開きの組み（"1|2,3|4,5"）
+  function initReader(R) {
+  var DIR = R.getAttribute('data-dir') || 'sample/';
+  var N = +(R.getAttribute('data-n') || 30), RATIO = +(R.getAttribute('data-ratio') || 1241 / 1760);
+  var FIXED = R.getAttribute('data-spread');
   var stage = $('.rd-stage', R), track = $('.rd-track', R), range = $('.rd-range', R), count = $('.rd-count', R);
   var btnNext = $('.rd-arrow.next', R), btnPrev = $('.rd-arrow.prev', R), btnFull = $('.rd-full', R);
   var jumps = $$('.rd-jump button', R);
@@ -96,6 +107,7 @@
   function makeGroups(sp) {
     var g = [];
     if (!sp) { for (var p = 1; p <= N; p++) g.push([p]); return g; }
+    if (FIXED) return FIXED.split('|').map(function (x) { return x.split(',').map(Number); });
     g.push([1]);
     for (var q = 2; q <= N; q += 2) g.push(q + 1 <= N ? [q, q + 1] : [q]);
     return g;
@@ -113,7 +125,7 @@
     // track は dir="rtl" なので、先に書いた偶数ページが右に来る
     track.innerHTML = groups.map(function (g) {
       return '<div class="rd-slide' + (g.length > 1 ? ' pair' : '') + '">' + g.map(function (p) {
-        return '<div class="rd-page"><img data-src="sample/p' + pad(p) + '.webp" alt="試し読み ' + p + 'ページ" draggable="false"></div>';
+        return '<div class="rd-page"><img data-src="' + DIR + 'p' + pad(p) + '.webp" alt="試し読み ' + p + 'ページ" draggable="false"></div>';
       }).join('') + '</div>';
     }).join('');
     range.max = groups.length - 1;
@@ -181,8 +193,10 @@
   }
   R.addEventListener('keydown', key);
 
+  var modal = R.classList.contains('modal'), opener = null;
   function setFull(on) {
     R.classList.toggle('full', on);
+    if (modal && !on && opener) { opener.focus({ preventScroll: true }); }
     document.body.classList.toggle('reading', on);
     btnFull.setAttribute('aria-pressed', on);
     if (on) R.focus({ preventScroll: true });
@@ -197,4 +211,14 @@
   });
   if (wide.addEventListener) wide.addEventListener('change', build); else wide.addListener(build);
   build();
+  return { open: function (from) { opener = from || null; go(0, false); setFull(true); } };
+  }
+
+  $$('.reader').forEach(function (R) {
+    var api = initReader(R);
+    if (!R.id) return;
+    $$('[data-open="' + R.id + '"]').forEach(function (b) {
+      b.addEventListener('click', function () { api.open(b); });
+    });
+  });
 })();
