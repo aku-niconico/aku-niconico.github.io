@@ -1,0 +1,43 @@
+{
+  "note": "当日の頒布数。actual に各時間帯の部数を入れる（未定は null）。updated は「12/31 11:05」の形。",
+  "carried": 40,
+  "updated": null,
+  "slots": [
+    {
+      "from": "10:30",
+      "to": "11:00",
+      "pred": 4,
+      "actual": null
+    },
+    {
+      "from": "11:00",
+      "to": "12:00",
+      "pred": 7,
+      "actual": null
+    },
+    {
+      "from": "12:00",
+      "to": "13:00",
+      "pred": 5,
+      "actual": null
+    },
+    {
+      "from": "13:00",
+      "to": "14:00",
+      "pred": 7,
+      "actual": null
+    },
+    {
+      "from": "14:00",
+      "to": "15:00",
+      "pred": 4,
+      "actual": null
+    },
+    {
+      "from": "15:00",
+      "to": "16:00",
+      "pred": 3,
+      "actual": null
+    }
+  ]
+}

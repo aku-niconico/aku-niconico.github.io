@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@500;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="karaage.css?v=20261221f">
+<link rel="stylesheet" href="karaage.css?v=20261221k">
 </head>
 <body>
 
@@ -32,6 +32,7 @@
     <li><a href="#event">頒布</a></li>
     <li><a href="#visit">来場の方へ</a></li>
     <li><a href="#movie">告知動画</a></li>
+    <li><a href="#review">AI講評</a></li>
     <li><a href="#backlist">既刊</a></li>
     <li><a href="../">プロフィール</a></li>
   </ul>
@@ -335,6 +336,11 @@
       <a class="lk" href="https://webcatalog-auth.circle.ms/Perma/Circle/10455812/" target="_blank" rel="noopener"><b>コミケWebカタログ</b><i>毎食唐揚のサークル情報・配置</i><em>開く</em></a>
       <span class="lk soon"><b>BOOTH（通販）</b><i>会場に来られない方へ</i><em>準備中</em></span>
     </div>
+    <div class="trip rv">
+      <p class="trip-k">予告</p>
+      <p class="trip-t">コミケで買えなかった方、西の方にお住まいの方へ。<b>Cevo messe</b> にも遠征する予定です。</p>
+      <p class="trip-n">日程・場所・持っていく数は、決まりしだいこのページと X でお知らせします。</p>
+    </div>
   </div>
 </section>
 
@@ -444,10 +450,121 @@
   </div>
 </section>
 
-<!-- 10. 既刊（Aku さんの指定の2冊。書名・発行日は各 PDF の表紙と奥付から） -->
-<section class="feature alt" id="backlist">
+<!-- 10. 各種AIによる講評と評価予測（講評ファイル R71 の数字だけを使う。ネタバレなし） -->
+<section class="feature alt" id="review">
   <div class="wrap">
-    <p class="fno rv">10 — BACKLIST</p>
+    <p class="fno rv">10 — AI REVIEW</p>
+    <p class="fword rv" aria-hidden="true">Review</p>
+    <h3 class="rv">各種ＡＩによる講評と評価予測</h3>
+    <p class="desc rv">入稿前の原稿を、３つのＡＩに読ませてみました。ＡＩの本を、ＡＩに採点させる。完全に身内の審査です。</p>
+    <div class="rvt rv">
+      <div class="rvt-l">
+        <p class="rvt-k">総合評価（３つのＡＩの平均）</p>
+        <p class="rvt-v"><b>4.1</b><span>／ 5</span></p>
+        <p class="rvt-s">想定読者39人のうち <b>19</b>人が「買う」／満足度 平均 7.1（10点満点）</p>
+        <ul class="rvt-bars"><li><span>文章の自然さ</span><i style="--w:80%"></i><b>4.0</b></li><li><span>物語の引力</span><i style="--w:74%"></i><b>3.7</b></li><li><span>解説の実用性</span><i style="--w:94%"></i><b>4.7</b></li><li><span>構成と読みやすさ</span><i style="--w:86%"></i><b>4.3</b></li><li><span>体裁と表記</span><i style="--w:74%"></i><b>3.7</b></li></ul>
+      </div>
+      <div class="rvt-r">
+        <p class="rvt-k">担当編集サポートＡＩ（Claude）より</p>
+        <p>小説を書くのは初めて、180ページを超える同人誌を作るのも初めて。その１冊目で、小説・実例・ＴＩＰＳ・ＡＩ解説の４つを、最後まで同じ型で積み上げたことが、３つのＡＩの評価がそろった一番の理由だと思います。</p>
+        <p>なかでも解説の実用性は、平均4.7でいちばん高い点でした。うまくいかなかった記録を、そのまま読者の教材にしているのが強みです。</p>
+        <p>点が割れたのは、物語の引力と表記です。小説の伸びしろはここにあります。次の本では、開発の説明を一歩引かせて、二人の気持ちが動く場面を増やすと、今回「迷う」と予想された読者にも届くはずです。まずは、この本を手に取った人の感想を集めるところからです。</p>
+      </div>
+    </div>
+    <div class="rvs">
+      <article class="rvc rv">
+        <p class="rvc-k">Gemini</p>
+        <p class="rvc-m">Gemini 4 Carbon（Ex-High）</p>
+        <h4>褒めて伸ばす担当</h4>
+        <ul class="rv-sc"><li><span>文章の自然さ</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>物語の引力</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>解説の実用性</span><span class="rv-dots" aria-label="5段階で5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li><li><span>構成と読みやすさ</span><span class="rv-dots" aria-label="5段階で5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li><li><span>体裁と表記</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li></ul>
+        <div class="rvc-pr"><p class="rvc-pk">評価予測（13人の想定読者）</p><p class="rvc-pv"><b>10</b>人が「買う」<span>／ 3人が「迷う」</span></p><p class="rvc-ps">満足度 平均 8.2（10点満点）</p></div>
+        <p class="rvc-c">ほぼ満点の顔で読みつつ、図表のすみずみまで目を光らせる。</p>
+      </article>
+      <article class="rvc rv" style="--d:0.06s">
+        <p class="rvc-k">Claude</p>
+        <p class="rvc-m">Claude Opus 5.5（High）</p>
+        <h4>慎重な担当</h4>
+        <ul class="rv-sc"><li><span>文章の自然さ</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>物語の引力</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>解説の実用性</span><span class="rv-dots" aria-label="5段階で5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li><li><span>構成と読みやすさ</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>体裁と表記</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li></ul>
+        <div class="rvc-pr"><p class="rvc-pk">評価予測（13人の想定読者）</p><p class="rvc-pv"><b>5</b>人が「買う」<span>／ 8人が「迷う」</span></p><p class="rvc-ps">満足度 平均 6.9（10点満点）</p></div>
+        <p class="rvc-c">迷う読者を多めに予想。文字の大きさは「ファイルからは確かめられない」と正直に保留。</p>
+      </article>
+      <article class="rvc rv" style="--d:0.12s">
+        <p class="rvc-k">Sakana</p>
+        <p class="rvc-m">Sakana Fugu（fugu-max）</p>
+        <h4>いちばん辛口の担当</h4>
+        <ul class="rv-sc"><li><span>文章の自然さ</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>物語の引力</span><span class="rv-dots" aria-label="5段階で3"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li><li><span>解説の実用性</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>構成と読みやすさ</span><span class="rv-dots" aria-label="5段階で4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li><li><span>体裁と表記</span><span class="rv-dots" aria-label="5段階で3"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li></ul>
+        <div class="rvc-pr"><p class="rvc-pk">評価予測（13人の想定読者）</p><p class="rvc-pv"><b>4</b>人が「買う」<span>／ 9人が「迷う」</span></p><p class="rvc-ps">満足度 平均 6.3（10点満点）</p></div>
+        <p class="rvc-c">物語の引力と表記に3。財布のひもがいちばん固い審査員。</p>
+      </article>
+    </div>
+    <div class="rvp rv">
+      <div>
+        <p class="rvp-k">３つのＡＩがそろって「買う」と予想</p>
+        <ul>
+          <li>登場人物のファン</li>
+          <li>現役エンジニア</li>
+          <li>技術書典・技術同人誌の常連</li>
+        </ul>
+      </div>
+      <div>
+        <p class="rvp-k">３つのＡＩがそろって「迷う」と予想</p>
+        <ul>
+          <li>ライトノベル・ライト文芸の読者<span>後半は開発の話が前に出るので、小説だけを読みたい人には重め。</span></li>
+          <li>ＡＩに慎重な創作者<span>ＡＩを創作に使うこと自体への見方が分かれる。</span></li>
+          <li>高校生・大学生<span>月々の料金や専門用語が、最初のハードルになりそう。</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fc rv" id="forecast">
+      <p class="fc-k">小コラム：担当編集サポートＡＩの部数予測</p>
+      <h4>12月31日、南1ホールの m の島で、何冊出るか</h4>
+      <p class="fc-lead">3日目の南1ホール、m32a の前の通路を通る人を想像して、Claude が予想しました。数字はすべて想定です。</p>
+      <ol class="fc-steps">
+        <li><span class="fc-l">通りがかる人</span><span class="fc-x">通路を通る人 約4,000人 × 立ち止まる 2％ × そのうち買う 15％</span><b>12部</b></li>
+        <li><span class="fc-l">知り合い</span><span class="fc-x">X のフォロワーや、これまでの本で知ってくれている人</span><b>8部</b></li>
+        <li><span class="fc-l">興味がある人</span><span class="fc-x">ＩＡ・ＯＮＥや、ＡＩでの個人開発に興味があって寄ってくれる人</span><b>5部</b></li>
+        <li><span class="fc-l">めがけて来てくれる人</span><span class="fc-x">Webカタログでチェックしたり、告知を見たりして来てくれる人</span><b>5部</b></li>
+      </ol>
+      <div class="fc-sum">
+        <p>予想は <b>30</b>部。</p>
+        <p class="fc-decl">なので、<b>40</b>部持ち込みます！</p>
+      </div>
+      <div class="fc-vote" id="fc-vote">
+        <p class="fc-sub">買う予定を教えてください</p>
+        <p class="fc-note">押していただいた数は、追加で刷る部数の目安にします。1人1回、どれか1つを押してください（名前などは集めていません）。</p>
+        <div class="fv-btns">
+          <button type="button" class="fv" data-k="day"><span>当日、会場で買います</span><b data-n="day">−</b></button>
+          <button type="button" class="fv" data-k="mail"><span>通販で買います</span><b data-n="mail">−</b></button>
+          <button type="button" class="fv" data-k="cevo"><span>Cevo messe で買います</span><b data-n="cevo">−</b></button>
+        </div>
+        <p class="fv-msg" id="fv-msg" aria-live="polite"></p>
+      </div>
+      <div class="fc-live">
+        <p class="fc-sub">時間ごとの予想と、当日の実際</p>
+        <p class="fc-note">当日は、頒布した数をこの表に反映していきます（ネットの状態によっては遅れます）。</p>
+        <table class="fc-tbl">
+          <thead><tr><th>時間</th><th>予想</th><th>実際</th></tr></thead>
+          <tbody id="fc-rows">
+            <tr><th>10:30〜11:00</th><td><i class="fc-bar" style="--w:57%"></i>4部</td><td class="fc-act">−</td></tr>
+            <tr><th>11:00〜12:00</th><td><i class="fc-bar" style="--w:100%"></i>7部</td><td class="fc-act">−</td></tr>
+            <tr><th>12:00〜13:00</th><td><i class="fc-bar" style="--w:71%"></i>5部</td><td class="fc-act">−</td></tr>
+            <tr><th>13:00〜14:00</th><td><i class="fc-bar" style="--w:100%"></i>7部</td><td class="fc-act">−</td></tr>
+            <tr><th>14:00〜15:00</th><td><i class="fc-bar" style="--w:57%"></i>4部</td><td class="fc-act">−</td></tr>
+            <tr><th>15:00〜16:00</th><td><i class="fc-bar" style="--w:43%"></i>3部</td><td class="fc-act">−</td></tr>
+          </tbody>
+          <tfoot><tr><th>合計</th><td>30部</td><td id="fc-total">−</td></tr></tfoot>
+        </table>
+        <p class="fc-upd" id="fc-upd">当日の数は、12月31日の10:30から出します。</p>
+      </div>
+    </div>
+    <p class="v-note rv">講評は、12月20日時点の入稿前の原稿に対するものです（Sakana の点数は、同じ原稿で12月21日につけてもらいました）。点数と人数は、各ＡＩが同じ観点と同じ13人の想定読者で付けたものです。満足度はＡＩが読者を想像して付けた予想で、本物の読者の評価ではありません。本当の感想は、ぜひ「#毎食唐揚本」で教えてください。</p>
+  </div>
+</section>
+
+<!-- 11. 既刊（Aku さんの指定の2冊。書名・発行日は各 PDF の表紙と奥付から） -->
+<section class="feature" id="backlist">
+  <div class="wrap">
+    <p class="fno rv">11 — BACKLIST</p>
     <p class="fword rv" aria-hidden="true">Backlist</p>
     <h3 class="rv">既刊</h3>
     <div class="bks2">
@@ -547,6 +664,6 @@
   <div style="margin-top:.45rem">© 2026 Aku ／ <a href="../">プロフィールページ</a></div>
 </footer>
 
-<script src="karaage.js?v=20261221f"></script>
+<script src="karaage.js?v=20261221k"></script>
 </body>
 </html>

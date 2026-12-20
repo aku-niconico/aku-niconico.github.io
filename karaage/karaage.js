@@ -241,6 +241,75 @@
   return { open: function (from) { opener = from || null; go(0, false); setFull(true); } };
   }
 
+  /* ── 部数予測：当日の数は sales.json から読む（Aku さんの報告を Claude が反映する） ── */
+  (function () {
+    var rows = document.getElementById('fc-rows');
+    if (!rows || !window.fetch) return;
+    function load() {
+      fetch('sales.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+        var trs = rows.querySelectorAll('tr'), sum = 0, any = false;
+        (d.slots || []).forEach(function (sl, i) {
+          var cell = trs[i] && trs[i].querySelector('.fc-act');
+          if (!cell) return;
+          if (typeof sl.actual === 'number') { cell.textContent = sl.actual + '部'; sum += sl.actual; any = true; }
+          else cell.textContent = '−';
+        });
+        if (!any) return;
+        document.getElementById('fc-total').textContent = sum + '部';
+        document.getElementById('fc-upd').textContent = (d.updated ? '最終更新：' + d.updated + '　' : '') + '残り ' + Math.max(0, (d.carried || 0) - sum) + '部';
+      }).catch(function () {});
+    }
+    load();
+    window.setInterval(load, 5 * 60 * 1000);
+  })();
+
+  /* ── 買う予定の投票：Firestore（mynews-7bf80 の karaage_votes/counts）。ルールで「1つを1だけ増やす」と「読む」だけを許している ── */
+  (function () {
+    var box = document.getElementById('fc-vote');
+    if (!box || !window.fetch) return;
+    var KEY = 'AIzaSyAoH4eBWH9lBcIf0pRWN2FwuK9wwxxr4Oo';
+    var DOC = 'projects/mynews-7bf80/databases/(default)/documents/karaage_votes/counts';
+    var API = 'https://firestore.googleapis.com/v1/';
+    var LS = 'karaage_vote_c109';
+    var btns = $$('.fv', box), msg = document.getElementById('fv-msg');
+    var voted = null;
+    try { voted = window.localStorage.getItem(LS); } catch (e) {}
+    function show(f) {
+      ['day', 'mail', 'cevo'].forEach(function (k) {
+        var b = box.querySelector('[data-n="' + k + '"]');
+        if (b && f && f[k]) b.textContent = f[k].integerValue;
+      });
+    }
+    function lock() {
+      btns.forEach(function (b) { b.disabled = true; b.classList.toggle('on', b.getAttribute('data-k') === voted); });
+      if (voted) msg.textContent = 'ありがとうございます！ 押していただいた分は、部数の目安にします。';
+    }
+    function load() {
+      fetch(API + DOC + '?key=' + KEY).then(function (r) { return r.json(); }).then(function (d) { show(d.fields); }).catch(function () {});
+    }
+    if (voted) lock();
+    load();
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (voted) return;
+        var k = b.getAttribute('data-k');
+        btns.forEach(function (x) { x.disabled = true; });
+        fetch(API + 'projects/mynews-7bf80/databases/(default)/documents:commit?key=' + KEY, {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ writes: [{ transform: { document: DOC, fieldTransforms: [{ fieldPath: k, increment: { integerValue: '1' } }] }, currentDocument: { exists: true } }] })
+        }).then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          voted = k;
+          try { window.localStorage.setItem(LS, k); } catch (e) {}
+          lock(); load();
+        }).catch(function () {
+          btns.forEach(function (x) { x.disabled = false; });
+          msg.textContent = 'うまく送れませんでした。時間をおいて、もう一度押してください。';
+        });
+      });
+    });
+  })();
+
   $$('.reader').forEach(function (R) {
     var api = initReader(R);
     if (!R.id) return;
