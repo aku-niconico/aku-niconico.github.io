@@ -106,3 +106,13 @@ section > .inner { position: relative; z-index: 1; }
   .hx-bg i.on { animation: none; }
   .scue::after { animation: none; }
 }
+
+/* サークル（毎食唐揚）：表4の空に表1を立てる */
+.circle-shot { display: block; min-height: 340px; }
+.circle-shot .circle-cover {
+  position: absolute; left: 50%; top: 50%; height: 84%; width: auto; max-width: none;
+  transform: translate(-50%, -50%) rotate(-2deg); border-radius: 2px 5px 5px 2px;
+  box-shadow: 18px 24px 48px rgba(6, 4, 20, .55), 4px 6px 14px rgba(6, 4, 20, .4);
+  transition: transform .6s var(--ease);
+}
+.circle-shot:hover .circle-cover { transform: translate(-50%, -52%) rotate(0deg); }
