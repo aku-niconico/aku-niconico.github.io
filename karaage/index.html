@@ -23,11 +23,15 @@
 <nav class="kn" aria-label="ページ内の移動">
   <a class="kn-brand" href="#top">毎食唐揚</a>
   <ul class="kn-links">
+    <li><a href="#about">概要</a></li>
+    <li><a href="#tech">解説の中身</a></li>
     <li><a href="#story">あらすじ</a></li>
-    <li><a href="#structure">本の構成</a></li>
+    <li><a href="#for">こんな人に</a></li>
     <li><a href="#sample">試し読み</a></li>
-    <li><a href="#spec">仕様</a></li>
-    <li><a href="#event">頒布情報</a></li>
+    <li><a href="#map">会場</a></li>
+    <li><a href="#event">頒布</a></li>
+    <li><a href="#movie">告知動画</a></li>
+    <li><a href="#backlist">既刊</a></li>
     <li><a href="../">プロフィール</a></li>
   </ul>
   <a class="kn-get" href="#sample">試し読み</a>
@@ -46,7 +50,7 @@
       <p class="lead">AIと0から、アプリの公開まで。<br>異星人の姉妹の1年を、小説で読む個人開発の記録。<br>解説は入門から実践まで。</p>
       <div class="cta">
         <a class="pill gold" href="#sample">試し読みする</a>
-        <a class="pill" href="#event">頒布情報</a>
+        <a class="pill" href="#map">会場と頒布</a>
       </div>
       <p class="when"><b>12/31</b><span>3日目</span><b>南1ホール m32a</b></p>
     </div>
@@ -60,10 +64,126 @@
   <div class="scue" aria-hidden="true">SCROLL</div>
 </header>
 
-<!-- あらすじ：裏表紙の文 -->
+<!-- 1. 本の概要（はじめにの文から） -->
+<section class="feature" id="about">
+  <div class="wrap">
+    <p class="fno rv">01 — OVERVIEW</p>
+    <p class="fword rv" aria-hidden="true">Overview</p>
+    <h3 class="rv">物語を楽しみながら、ＡＩを使った個人開発を<br class="pc">少しずつ学べる本</h3>
+    <p class="desc rv">小説を軸にして、章末に技術的な解説を入れる形にしました。多くの章は「小説→実例→ＴＩＰＳ→ＡＩ解説」の順になっていて、最初は小説とＴＩＰＳだけ読み、気になった時にＡＩ解説を覗く読み方でも楽しめます。</p>
+    <ol class="flow">
+      <li class="rv"><span class="n">01</span><b>小説</b><p>異星人の姉妹ＩＡとＯＮＥが、ＡＩを相棒に挑む物語。</p></li>
+      <li class="rv" style="--d:.08s"><span class="n">02</span><b>実例</b><p>著者の開発記録（Gitの履歴・開発資料・作業ログ）をもとにした、実際の例。</p></li>
+      <li class="rv" style="--d:.16s"><span class="n">03</span><b>ＴＩＰＳ</b><p>物語から取り出した、誰にでも使えるコツ。</p></li>
+      <li class="rv" style="--d:.24s"><span class="n">04</span><b>ＡＩ解説</b><p>ＡＩの中身と使い方。入門から実践まで。</p></li>
+    </ol>
+    <div class="split spec-wrap">
+      <table class="spec rv">
+        <tr><th>書名</th><td>ＩＡとＯＮＥがＡＩと０から始める！個人開発日記</td></tr>
+        <tr><th>著者</th><td>Aku</td></tr>
+        <tr><th>サークル</th><td>毎食唐揚</td></tr>
+        <tr><th>判型</th><td>A5判（幅148ミリ、高さ210ミリ）</td></tr>
+        <tr><th>ページ数</th><td>184ページ</td></tr>
+        <tr><th>本文</th><td>モノクロ・縦書き・右綴じ</td></tr>
+        <tr><th>表紙</th><td>カラー</td></tr>
+        <tr><th>発行</th><td>2026年12月31日　コミックマーケット109</td></tr>
+      </table>
+      <figure class="rv spec-fig">
+        <img src="img/cover_s.jpg" width="601" height="852" alt="表紙" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 技術面の解説で扱うこと（本文の見出しから） -->
+<section class="feature alt" id="tech">
+  <div class="wrap">
+    <p class="fno rv">02 — INSIDE</p>
+    <p class="fword rv" aria-hidden="true">Inside</p>
+    <h3 class="rv">技術面の解説で扱うこと</h3>
+      <p class="desc rv">章ごとの【ＡＩ解説】・ＴＩＰＳ・【実例】の見出しを、そのまま並べました。</p>
+    <ul class="kw rv" aria-label="主な話題">
+      <li>設計書と壁打ち</li><li>バックアップとGit</li><li>エラー相談の３点セット</li><li>合格基準とペルソナ確認</li>
+      <li>ＡＩエージェントとハーネス</li><li>自動承認（auto mode）</li><li>コンテキスト管理</li><li>ローカルＡＩとＲＡＧ</li>
+      <li>ＭｏＥと量子化</li><li>権利関係</li><li>実機デバッグ</li><li>Google Play公開の６ステップ</li><li>ＨＩＴＬ</li>
+    </ul>
+    <div class="tcs">
+        <article class="tc rv" style="--d:0.00s">
+          <p class="tc-ch"><span>プロローグ</span>アンコールのあとで</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>ＡＩの中身と、できること</h4>
+          <ul class="tc-ai"><li>この本でいうＡＩの範囲</li><li>みんな、ＡＩを何に使っているのか</li><li>ＬＬＭは次の言葉を選んでいるだけ</li><li>全てＡＩに任せて良いわけではない</li></ul>
+          <p class="tc-k">ＴＩＰＳ</p>
+          <ul class="tc-tips"><li>始める前に用意するもの</li><li>本当に作る必要があるか、先に考える</li><li>丸投げしないで、先に設計する</li><li>思ったことを、そのまま伝えて壁打ちする</li><li>設計書は絶対に必要</li><li>バックアップをとっておく</li><li>サイトの中身と、公開の仕組み</li></ul>
+          <p class="tc-ex"><span>実例</span>著者の最初のサイト</p>
+        </article>
+        <article class="tc rv" style="--d:0.08s">
+          <p class="tc-ch"><span>第１章</span>わたし達による、わたし達のサイト</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>品質をどう確保するのか</h4>
+          <ul class="tc-ai"><li>合格基準を先に決めておく</li><li>別のＡＩに役割（ペルソナ）を与えて確認</li><li>なぜＡＩはデバッグで的外れな答えを出すのか</li></ul>
+          <p class="tc-k">ＴＩＰＳ</p>
+          <ul class="tc-tips"><li>ＡＩに「確認する手段」まで作らせる</li><li>ＡＩにバグ潰しをさせる</li><li>エラーの相談は「３点セット」で渡す</li><li>GitとGitHubで、いつでも戻れるようにする</li></ul>
+          <p class="tc-ex"><span>実例</span>紹介ページ公開の裏側</p>
+        </article>
+        <article class="tc rv" style="--d:0.00s">
+          <p class="tc-ch"><span>第２章</span>今度はわたし一人で</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>ＡＩ活用について</h4>
+          <ul class="tc-ai"><li>ＡＩを使うと仕事はどのくらい速くなるのか</li><li>学ぶ場面では使い方で差が出る</li><li>ＡＩがあるからこそ学ぶ</li></ul>
+          <p class="tc-k">ＴＩＰＳ</p>
+          <ul class="tc-tips"><li>ＡＩの進捗管理</li><li>分かりやすいバージョン管理を</li></ul>
+        </article>
+        <article class="tc rv" style="--d:0.08s">
+          <p class="tc-ch"><span>第３章</span>わたしのための、わたしのツールを</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>エージェントの外側の仕組み</h4>
+          <ul class="tc-ai"><li>ＬＬＭは「脳」、手足となるのは「ハーネス」</li><li>コンテキスト管理と、再発防止策</li><li>エージェントに任せれば本当に速くなるのか</li><li>ＡＩをＡＰＩアクセスで使う際に気をつけること</li></ul>
+          <p class="tc-k">ＴＩＰＳ</p>
+          <ul class="tc-tips"><li>慣れたらエージェント型へ</li><li>主流のＡＩエージェントツール</li><li>自動承認（auto mode）に任せて良い理由と前提</li><li>間違いが起きたら、原因分析と再発防止をさせる</li><li>閑話休題、お金の話</li></ul>
+          <p class="tc-ex"><span>実例</span>ＡＩに任せる仕組み（ハーネス）</p>
+        </article>
+        <article class="tc rv" style="--d:0.00s">
+          <p class="tc-ch"><span>第４章</span>パソコンの中の相談相手</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>ローカルモデルの仕組み</h4>
+          <ul class="tc-ai"><li>２０２６年の主流ローカルモデルとＭｏＥ</li><li>圧縮形式（量子化）とファイルフォーマット</li><li>ＰＣの動きが鈍くなったら</li></ul>
+          <p class="tc-k">ＴＩＰＳ</p>
+          <ul class="tc-tips"><li>ローカルＡＩとクラウド型ＡＩの違い</li><li>ローカルＡＩを使う三つのメリット</li><li>ローカルＡＩの四つのデメリット</li><li>手元のメモから探させるコツ（ＲＡＧ）</li><li>ＡＩと創作をめぐる議論</li><li>ＡＩでの開発で最も大事なのは権利関係</li></ul>
+          <p class="tc-ex"><span>実例</span>ローカルＡＩを活用したアプリ</p>
+        </article>
+        <article class="tc rv" style="--d:0.08s">
+          <p class="tc-ch"><span>第５章</span>見たままの色を残したい</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>実機デバッグと画像の処理</h4>
+          <ul class="tc-ai"><li>実機デバッグ時の注意点</li><li>微細な処理をＡＩに任せるということ</li></ul>
+          <p class="tc-k">ＴＩＰＳ</p>
+          <ul class="tc-tips"><li>「なんか違う」を言葉に分解する</li><li>シミュレーションが通っても動くとは限らない</li><li>ＡＩに採点してもらいながら完成度を上げる</li></ul>
+          <p class="tc-ex"><span>実例</span>ＡＫ ＣＡＭＥＲＡ</p>
+        </article>
+        <article class="tc rv" style="--d:0.00s">
+          <p class="tc-ch"><span>第６章</span>ファンも巻き込んで</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>アプリを公開する前の確認</h4>
+          <ul class="tc-ai"><li>ＡＫ ＣＡＭＥＲＡでの実例</li></ul>
+          <p class="tc-k">ＴＩＰＳ</p>
+          <ul class="tc-tips"><li>問題の多くは分割・整理すれば簡単</li><li>アプリストアで公開する前に確認すべき視点</li><li>Google Playで公開するまでの６ステップ</li></ul>
+          <p class="tc-ex"><span>実例</span>テスターさんと作ったアプリ</p>
+        </article>
+        <article class="tc rv" style="--d:0.08s">
+          <p class="tc-ch"><span>終章</span>年末ライブに向けて</p>
+          <p class="tc-k">ＡＩ解説</p>
+          <h4>ＡＩ時代の人間の価値</h4>
+          <ul class="tc-ai"><li>ＨＩＴＬとは何か</li><li>どこを自動化し、どこを人間が担当するのか</li><li>錆びない「自分自身の感性」を磨く</li></ul>
+        </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. あらすじ（表紙 docx の表4の文） -->
 <section class="story" id="story">
   <div class="wrap">
-    <p class="fno rv">STORY</p>
+    <p class="fno rv">03 — STORY</p>
     <h2 class="rv">「コードが書けなくても、<br>アプリは作れる？」</h2>
     <div class="body">
       <p class="rv">異星人の姉妹・IAとONEが、AIを相棒に0からアプリ公開まで挑む1年の記録。</p>
@@ -71,25 +191,6 @@
       <p class="rv">物語の後には、実際にコードを1行も書かずアプリを公開した著者の実例とTIPSを収録。</p>
       <p class="rv last">読み終わる頃、きっとあなたも何か作りたくなる。</p>
     </div>
-  </div>
-</section>
-
-<div class="bigword" aria-hidden="true"><span>Maishoku Karaage — Comic Market 109 — Maishoku Karaage — Comic Market 109 —</span></div>
-
-<!-- 本の構成 -->
-<section class="feature" id="structure">
-  <div class="wrap">
-    <p class="fno rv">STRUCTURE</p>
-    <p class="fword rv" aria-hidden="true">Structure</p>
-    <h3 class="rv">各章は、４つのパートでできています</h3>
-    <p class="desc rv">本書は、ＩＡとＯＮＥの小説、ＴＩＰＳ、ＡＩ解説、著者の実例からできています。章ごとに、次の順で並んでいます。</p>
-    <ol class="flow">
-      <li class="rv"><span class="n">01</span><b>小説</b><p>異星人の姉妹ＩＡとＯＮＥが、ＡＩを相棒に挑む物語。</p></li>
-      <li class="rv" style="--d:.08s"><span class="n">02</span><b>実例</b><p>著者の開発記録（Gitの履歴・開発資料・作業ログ）をもとにした、実際の例。</p></li>
-      <li class="rv" style="--d:.16s"><span class="n">03</span><b>ＴＩＰＳ</b><p>物語から取り出した、誰にでも使えるコツ。</p></li>
-      <li class="rv" style="--d:.24s"><span class="n">04</span><b>ＡＩ解説</b><p>ＡＩの中身と使い方。入門から実践まで。</p></li>
-    </ol>
-
     <div class="chapters rv">
       <p class="chap-k">CONTENTS</p>
       <ul>
@@ -106,10 +207,28 @@
   </div>
 </section>
 
+<div class="bigword" aria-hidden="true"><span>Maishoku Karaage — Comic Market 109 — Maishoku Karaage — Comic Market 109 —</span></div>
+
+<!-- 4. どんな人向けか（案。Aku さんの確認待ち） -->
+<section class="feature" id="for">
+  <div class="wrap">
+    <p class="fno rv">04 — FOR YOU</p>
+    <p class="fword rv" aria-hidden="true">For you</p>
+    <h3 class="rv">こんな人に読んでほしい本です</h3>
+      <div class="who">
+        <div class="w rv"><span class="n">01</span><b>ＡＩで何か作ってみたいけれど、<br>コードは書けない人</b><p>コンピュータに詳しくない人にも分かるように構成しています。著者もコードを一度も書かないまま、ＡＩに作業させてアプリを公開しました。</p></div>
+        <div class="w rv" style="--d:.08s"><span class="n">02</span><b>物語を楽しみながら、<br>少しずつ学びたい人</b><p>最初は小説とＴＩＰＳだけ読み、気になった時にＡＩ解説を覗く読み方でも楽しめます。</p></div>
+        <div class="w rv" style="--d:.16s"><span class="n">03</span><b>もうＡＩで開発している人</b><p>ＡＩ解説は、エージェントとハーネス、ローカルモデル、ＨＩＴＬまで。ゆるい話から始めて、ガチ勢にも響く内容を厳選しました。</p></div>
+        <div class="w rv" style="--d:.24s"><span class="n">04</span><b>ＩＡとＯＮＥが好きな人</b><p>異星人の姉妹が、ＡＩを相棒にサイト、ツール、カメラアプリへと挑む1年の物語です。</p></div>
+      </div>
+    <div class="btns rv" style="margin-top:2rem"><a class="pill gold" href="#sample">まずは試し読み</a></div>
+  </div>
+</section>
+
 <!-- 試し読み -->
 <section class="feature alt" id="sample">
   <div class="wrap">
-    <p class="fno rv">SAMPLE</p>
+    <p class="fno rv">05 — SAMPLE</p>
     <p class="fword rv" aria-hidden="true">Read</p>
     <h3 class="rv">冒頭30ページを試し読み</h3>
     <p class="desc rv">扉と目次、はじめにから、プロローグの小説・実例・ＴＩＰＳ・ＡＩ解説まで。本と同じ右綴じです。左へめくって読み進めてください。</p>
@@ -142,39 +261,58 @@
   </div>
 </section>
 
-<!-- 仕様 -->
-<section class="feature" id="spec">
+<!-- 6. 会場の地図（自分で描いた簡単な図。公式の地図は使わない） -->
+<section class="feature" id="map">
   <div class="wrap">
-    <div class="split">
-      <div>
-        <p class="fno rv">SPEC</p>
-        <p class="fword rv" aria-hidden="true">Spec</p>
-        <h3 class="rv">本の仕様</h3>
-        <table class="spec rv">
-          <tr><th>書名</th><td>ＩＡとＯＮＥがＡＩと０から始める！個人開発日記</td></tr>
-          <tr><th>著者</th><td>Aku</td></tr>
-          <tr><th>サークル</th><td>毎食唐揚</td></tr>
-          <tr><th>判型</th><td>A5判（幅148ミリ、高さ210ミリ）</td></tr>
-          <tr><th>ページ数</th><td>184ページ</td></tr>
-          <tr><th>本文</th><td>モノクロ・縦書き・右綴じ</td></tr>
-          <tr><th>表紙</th><td>カラー</td></tr>
-          <tr><th>発行</th><td>2026年12月31日　コミックマーケット109</td></tr>
-          <!-- 頒布価格：決まったら「調整中」を置き換える -->
-          <tr><th>頒布価格</th><td class="tbd">調整中</td></tr>
-        </table>
-      </div>
-      <figure class="rv spec-fig">
-        <img src="img/cover_s.jpg" width="601" height="852" alt="表紙" loading="lazy">
-      </figure>
+    <p class="fno rv">06 — MAP</p>
+    <p class="fword rv" aria-hidden="true">Map</p>
+    <h3 class="rv">東京ビッグサイト 南1ホール m32a</h3>
+    <div class="map rv">
+      <svg class="map-svg" viewBox="0 0 820 440" role="img" aria-labelledby="mapT mapD">
+          <title id="mapT">東京ビッグサイトの簡単な配置図</title>
+          <desc id="mapD">西展示棟の南に南展示棟があり、その南1ホールのmブロック32aが毎食唐揚のスペースです。東展示棟は会議棟の東側にあります。配置はおおまかな目安です。</desc>
+          <defs>
+            <linearGradient id="gS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2679a"/><stop offset="1" stop-color="#f2a65a"/></linearGradient>
+            <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.05)"/></pattern>
+          </defs>
+          <rect x="0" y="0" width="820" height="440" fill="url(#grid)"/>
+          <g class="bld">
+            <rect x="70" y="56" width="240" height="132" rx="6"/>
+            <text x="190" y="128" text-anchor="middle">西展示棟</text>
+            <path d="M372 92 L436 92 L420 150 L388 150 Z"/>
+            <text x="404" y="178" text-anchor="middle" class="sm">会議棟</text>
+            <rect x="480" y="56" width="290" height="250" rx="6"/>
+            <text x="565" y="186" text-anchor="middle">東展示棟</text>
+            <path d="M310 122 H372 M436 122 H480" class="road"/>
+          </g>
+          <rect x="62" y="222" width="256" height="148" rx="10" fill="url(#gS)" opacity=".35" filter="url(#glow)"/>
+          <rect x="70" y="230" width="240" height="132" rx="6" class="south"/>
+          <text x="190" y="282" text-anchor="middle" class="south-t">南展示棟</text>
+          <text x="190" y="310" text-anchor="middle" class="south-s">南1ホール</text>
+          <path d="M190 188 V230" class="road"/>
+          <g class="pin" transform="translate(190 336)">
+            <circle r="15" class="pin-ring"/><circle r="6" fill="#fff"/>
+          </g>
+          <path d="M206 336 H360 L384 360" class="lead"/>
+          <g transform="translate(384 330)">
+            <rect width="230" height="78" rx="8" class="tag"/>
+            <text x="18" y="30" class="tag-k">南1ホール</text>
+            <text x="18" y="62" class="tag-v">m32a</text>
+            <text x="120" y="62" class="tag-s">毎食唐揚</text>
+          </g>
+          <g transform="translate(760 392)" class="north"><path d="M0 -22 L8 0 L0 -5 L-8 0 Z"/><text y="18" text-anchor="middle">N</text></g>
+        </svg>
     </div>
+    <p class="note2 rv">簡単な配置図です。建物の形・縮尺・ホール内の位置は目安です。正確な位置は、コミケWebカタログの配置図で確かめてください。</p>
   </div>
 </section>
 
-<!-- 頒布情報 -->
+<!-- 7・8. 頒布情報・価格・電子マネー・通販 -->
 <section class="event" id="event">
   <div class="event-sky" aria-hidden="true"></div>
   <div class="wrap">
-    <p class="fno rv">EVENT</p>
+    <p class="fno rv">07 — EVENT</p>
     <p class="fword rv" aria-hidden="true">C109</p>
     <div class="ticket rv">
       <div class="t-main">
@@ -185,11 +323,96 @@
       </div>
       <div class="t-side">
         <p><span>新刊</span>ＩＡとＯＮＥがＡＩと０から始める！個人開発日記</p>
-        <!-- 頒布価格：決まったら「調整中」を置き換える -->
+        <!-- 頒布価格・電子マネー：決まったら「調整中」を置き換える -->
         <p><span>頒布価格</span><em class="tbd">調整中</em></p>
+        <p><span>使える電子マネー</span><em class="tbd">調整中</em></p>
         <p><span>ハッシュタグ</span><a href="https://x.com/search?q=%23%E6%AF%8E%E9%A3%9F%E5%94%90%E6%8F%9A%E6%9C%AC" target="_blank" rel="noopener">#毎食唐揚本</a></p>
       </div>
     </div>
+    <!-- 8. リンクが決まったら span を a に替える -->
+    <div class="links rv">
+      <span class="lk soon"><b>コミケWebカタログ</b><i>サークル情報・配置図</i><em>準備中</em></span>
+      <span class="lk soon"><b>BOOTH（通販）</b><i>会場に来られない方へ</i><em>準備中</em></span>
+    </div>
+  </div>
+</section>
+
+<!-- 9. 告知動画（ニコニコ動画。公開したら iframe に替える） -->
+<section class="feature" id="movie">
+  <div class="wrap">
+    <p class="fno rv">08 — MOVIE</p>
+    <p class="fword rv" aria-hidden="true">Movie</p>
+    <h3 class="rv">告知動画</h3>
+    <div class="movie rv">
+      <div class="mv-in">
+        <span class="mv-play" aria-hidden="true"></span>
+        <p class="mv-k">COMING SOON</p>
+        <p class="mv-t">ニコニコ動画で公開予定です（準備中）</p>
+      </div>
+    </div>
+    <div class="btns rv"><a class="pill" href="https://www.nicovideo.jp/user/95850852" target="_blank" rel="noopener">ニコニコ動画のチャンネル</a></div>
+  </div>
+</section>
+
+<!-- 10. 既刊（Aku さんの指定の2冊。書名・発行日は各 PDF の表紙と奥付から） -->
+<section class="feature alt" id="backlist">
+  <div class="wrap">
+    <p class="fno rv">09 — BACKLIST</p>
+    <p class="fword rv" aria-hidden="true">Backlist</p>
+    <h3 class="rv">既刊</h3>
+    <div class="bks2">
+      <article class="bk2 rv">
+        <img src="img/kikan_nico.jpg" width="640" height="904" alt="『ニコニコ動画で10年投稿してみた。』の表紙" loading="lazy">
+        <div class="bk2-b">
+          <p class="bk2-d">2022年12月31日 発行（第二版）</p>
+          <h4>ニコニコ動画で10年投稿してみた。</h4>
+          <p class="bk2-s">本当に響く人にだけ届ける動画投稿ライフ</p>
+          <div class="bk2-btns"><button type="button" class="pill gold" data-open="rd-nico">試し読み</button><span class="bk2-n">冒頭5ページ</span></div>
+        </div>
+      </article>
+      <article class="bk2 rv" style="--d:.08s">
+        <img src="img/kikan_ecl.jpg" width="640" height="904" alt="『エクリプスクロスライフ！』の表紙" loading="lazy">
+        <div class="bk2-b">
+          <p class="bk2-d">2021年12月31日 発行</p>
+          <h4>エクリプスクロスライフ！</h4>
+          <p class="bk2-s">アウトランダーですか？ いいえ、エクロスです。</p>
+          <div class="bk2-btns"><button type="button" class="pill gold" data-open="rd-ecl">試し読み</button><span class="bk2-n">表紙と7ページ</span><a class="pill" href="https://sakego.booth.pm/items/3541734" target="_blank" rel="noopener">BOOTH で見る</a></div>
+        </div>
+      </article>
+    </div>
+    <div class="reader modal" id="rd-nico" tabindex="-1" data-dir="sample/nico/" data-n="5" data-ratio="0.70793" data-spread="1|2,3|4,5" aria-roledescription="試し読み" aria-label="ニコニコ動画で10年投稿してみた。の試し読み（5ページ）">
+      <div class="rd-top">
+        <p class="rd-title">ニコニコ動画で10年投稿してみた。</p>
+        <button type="button" class="rd-full" aria-pressed="false"><span class="on-txt">閉じる</span><span class="off-txt">大きく読む</span></button>
+      </div>
+      <div class="rd-stage">
+        <div class="rd-track" dir="rtl"></div>
+        <button type="button" class="rd-arrow next" aria-label="次のページへ（左）">‹</button>
+        <button type="button" class="rd-arrow prev" aria-label="前のページへ（右）">›</button>
+      </div>
+      <div class="rd-bar">
+        <span class="rd-hint">← 次へ</span>
+        <input type="range" class="rd-range" dir="rtl" min="0" max="0" value="0" aria-label="ページを選ぶ">
+        <span class="rd-count" aria-live="polite">1 / 5</span>
+      </div>
+    </div>
+    <div class="reader modal" id="rd-ecl" tabindex="-1" data-dir="sample/ecl/" data-n="8" data-ratio="0.70793" data-spread="1|2|3,4|5,6|7,8" aria-roledescription="試し読み" aria-label="エクリプスクロスライフ！の試し読み（8ページ）">
+      <div class="rd-top">
+        <p class="rd-title">エクリプスクロスライフ！</p>
+        <button type="button" class="rd-full" aria-pressed="false"><span class="on-txt">閉じる</span><span class="off-txt">大きく読む</span></button>
+      </div>
+      <div class="rd-stage">
+        <div class="rd-track" dir="rtl"></div>
+        <button type="button" class="rd-arrow next" aria-label="次のページへ（左）">‹</button>
+        <button type="button" class="rd-arrow prev" aria-label="前のページへ（右）">›</button>
+      </div>
+      <div class="rd-bar">
+        <span class="rd-hint">← 次へ</span>
+        <input type="range" class="rd-range" dir="rtl" min="0" max="0" value="0" aria-label="ページを選ぶ">
+        <span class="rd-count" aria-live="polite">1 / 8</span>
+      </div>
+    </div>
+    <div class="btns rv"><a class="pill" href="https://sakego.booth.pm/" target="_blank" rel="noopener">BOOTH のショップを見る</a></div>
   </div>
 </section>
 
