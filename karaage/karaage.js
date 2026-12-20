@@ -267,7 +267,6 @@
   (function () {
     var box = document.getElementById('fc-vote');
     if (!box || !window.fetch) return;
-    var KEY = 'AIzaSyAoH4eBWH9lBcIf0pRWN2FwuK9wwxxr4Oo';
     var DOC = 'projects/mynews-7bf80/databases/(default)/documents/karaage_votes/counts';
     var API = 'https://firestore.googleapis.com/v1/';
     var LS = 'karaage_vote_c109';
@@ -285,7 +284,7 @@
       if (voted) msg.textContent = 'ありがとうございます！ 押していただいた分は、部数の目安にします。';
     }
     function load() {
-      fetch(API + DOC + '?key=' + KEY).then(function (r) { return r.json(); }).then(function (d) { show(d.fields); }).catch(function () {});
+      fetch(API + DOC).then(function (r) { return r.json(); }).then(function (d) { show(d.fields); }).catch(function () {});
     }
     if (voted) lock();
     load();
@@ -294,7 +293,7 @@
         if (voted) return;
         var k = b.getAttribute('data-k');
         btns.forEach(function (x) { x.disabled = true; });
-        fetch(API + 'projects/mynews-7bf80/databases/(default)/documents:commit?key=' + KEY, {
+        fetch(API + 'projects/mynews-7bf80/databases/(default)/documents:commit', {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ writes: [{ transform: { document: DOC, fieldTransforms: [{ fieldPath: k, increment: { integerValue: '1' } }] }, currentDocument: { exists: true } }] })
         }).then(function (r) {
