@@ -1,7 +1,7 @@
 {
   "note": "当日の頒布数。actual に各時間帯の部数を入れる（未定は null）。text があれば、その行は部数の代わりに text を出す（合計は actual の足し算）。updated は「12/31 11:05」の形。",
   "carried": 40,
-  "updated": "12/31 15:05",
+  "updated": "12/31 15:14",
   "slots": [
     {
       "from": "10:30",
@@ -40,7 +40,7 @@
       "from": "15:00",
       "to": "16:00",
       "pred": 3,
-      "actual": 1
+      "actual": 2
     }
   ]
 }
