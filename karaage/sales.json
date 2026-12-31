@@ -1,31 +1,34 @@
 {
-  "note": "当日の頒布数。actual に各時間帯の部数を入れる（未定は null）。updated は「12/31 11:05」の形。",
+  "note": "当日の頒布数。actual に各時間帯の部数を入れる（未定は null）。text があれば、その行は部数の代わりに text を出す（合計は actual の足し算）。updated は「12/31 11:05」の形。",
   "carried": 40,
-  "updated": null,
+  "updated": "12/31 13:11",
   "slots": [
     {
       "from": "10:30",
       "to": "11:00",
       "pred": 4,
-      "actual": null
+      "actual": null,
+      "text": "下の行に合算"
     },
     {
       "from": "11:00",
       "to": "12:00",
       "pred": 7,
-      "actual": null
+      "actual": 7,
+      "text": "12:19までに7部"
     },
     {
       "from": "12:00",
       "to": "13:00",
       "pred": 5,
-      "actual": null
+      "actual": 2,
+      "text": "12:19から2部"
     },
     {
       "from": "13:00",
       "to": "14:00",
       "pred": 7,
-      "actual": null
+      "actual": 1
     },
     {
       "from": "14:00",

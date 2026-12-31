@@ -251,8 +251,8 @@
         (d.slots || []).forEach(function (sl, i) {
           var cell = trs[i] && trs[i].querySelector('.fc-act');
           if (!cell) return;
-          if (typeof sl.actual === 'number') { cell.textContent = sl.actual + '部'; sum += sl.actual; any = true; }
-          else cell.textContent = '−';
+          if (typeof sl.actual === 'number') { sum += sl.actual; any = true; }
+          cell.textContent = sl.text || (typeof sl.actual === 'number' ? sl.actual + '部' : '−');
         });
         if (!any) return;
         document.getElementById('fc-total').textContent = sum + '部';
